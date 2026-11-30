@@ -47,10 +47,9 @@
   .ig { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; white-space: nowrap; text-decoration: none; background: var(--navy); color: var(--cream); border-radius: 999px; padding: 0 16px; font-weight: 800; font-size: 14.5px; line-height: 1.4; }
   .ig svg { flex: none; }
   .ig-h { color: #f3b27a; }
-  .sp { margin-top: 10px; padding-top: 12px; border-top: 2px solid var(--navy); display: flex; align-items: center; gap: 12px; }
-  .sp img { display: block; width: min(42vw, 240px); height: auto; flex: none; }
-  .sp-t { margin: 0; font-size: 13.5px; line-height: 1.75; color: var(--ink); }
-  .sp-t b { display: block; font-weight: 800; color: var(--orange); }
+  .stmt { margin-top: 10px; padding-top: 12px; border-top: 2px solid var(--navy); }
+  .stmt p { margin: 0 0 8px; font-size: 13.5px; line-height: 1.9; color: var(--ink); max-width: 68ch; }
+  .stmt p:last-child { margin-bottom: 0; }
   .quick { margin-top: 12px; }
   .q-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
   .quick h2 { margin: 0; font-size: 15px; font-weight: 800; color: var(--navy); white-space: nowrap; }
@@ -67,8 +66,7 @@
   @media (min-width: 820px) {
     .hero { padding-top: 32px; }
     .booom-xl img { width: 300px; }
-    .sp img { width: 300px; }
-    .sp-t { font-size: 15px; }
+    .stmt p { font-size: 15px; }
     .quick li .mk { height: 16px; max-width: 34%; }
   }
   /* brand cards: accent border, 6px edge bar on the start side, a motif texture behind */
@@ -322,9 +320,10 @@
       </a>
     </div>
     <p class="tag" lang="en" dir="ltr">DIFFERENT DIRECTIONS · ONE IDENTITY</p>
-    <div class="sp">
-      <img src="img/brand/steelpop.png" alt="STEEL POP — Happening at BOOOM" width="1024" height="280">
-      <p class="sp-t">چند برند مستقل زیر یک سقف؛<b>رویداد فروش در بوم</b></p>
+    <div class="stmt">
+      <p>بووووم فضایی مشترک برای گردهمایی سه برند ادد (ADDED)، دِموک (The Moak) و هشتاد و چهار (Eighty Four) است؛ جایی که طراحی، مد و سبک زندگی در کنار یکدیگر قرار می‌گیرند.</p>
+      <p>بووووم فراتر از یک شوروم، بستری برای تجربه‌ی ایده‌های تازه، تعامل با برندها و شکل‌گیری همکاری‌های متفاوت است. فضایی که با میزبانی رویدادها، پروژه‌های مشترک و تجربه‌های خلاقانه، تلاش می‌کند ارتباطی فراتر از محصولات و فضای فروش ایجاد کند.</p>
+      <p>در بووووم، هر همکاری فرصتی برای ساختن تجربه‌ای جدید و هر ایده، شروعی برای اتفاقی متفاوت است.</p>
     </div>
     <nav class="quick" aria-labelledby="quickTitle">
       <div class="q-head">
@@ -348,15 +347,7 @@
 </main>
 
 <section class="about wrap" id="about" aria-labelledby="aboutTitle">
-  <h2 id="aboutTitle" style="margin-top:0">درباره‌ی بووووم</h2>
-  <p class="txt" style="margin-top:0">بووووم فضایی مشترک برای گردهمایی سه برند ادد (ADDED)، دِموک (The Moak) و ۸۴ (84) است؛ جایی که طراحی، مد و سبک زندگی در کنار یکدیگر قرار می‌گیرند.</p>
-  <p class="txt">بووووم فراتر از یک شوروم، بستری برای تجربه‌ی ایده‌های تازه، تعامل با برندها و شکل‌گیری همکاری‌های متفاوت است. فضایی که با میزبانی رویدادها، پروژه‌های مشترک و تجربه‌های خلاقانه، تلاش می‌کند ارتباطی فراتر از محصولات و فضای فروش ایجاد کند.</p>
-  <p class="txt">در بووووم، هر همکاری فرصتی برای ساختن تجربه‌ای جدید و هر ایده، شروعی برای اتفاقی متفاوت است.</p>
-
-  <h2>درباره‌ی STEEL POP</h2>
-  <p class="txt" style="margin-top:0">پاپ‌آرت با رنگ‌های جسورانه و فرم‌های غیرمتعارف، نگاهی تازه به اشیای روزمره دارد. STEEL POP از تلاقی متریال استیل با این زبان بصری شکل گرفته؛ جایی که رنگ، فرم و متریال کنار هم قرار می‌گیرند تا تعریفی متفاوت از اشیای روزمره ارائه دهند.</p>
-
-  <h2>برندهای بوم</h2>
+  <h2 id="aboutTitle" style="margin-top:0">برندهای بوم</h2>
   <ul class="who" id="who"></ul>
 
   <h2>بوم در اینستاگرام</h2>
@@ -371,7 +362,6 @@
   <div class="foot-in">
     <img src="img/brand/booom.png" alt="BOOOM" width="387" height="72">
     <p class="foot-tag" lang="en">DIFFERENT DIRECTIONS · ONE IDENTITY</p>
-    <p><bdi lang="en">STEEL POP</bdi> · بوم</p>
     <p><a href="https://www.instagram.com/booom.tehran/" target="_blank" rel="noopener" lang="en" dir="ltr">@booom.tehran</a></p>
   </div>
 </footer>
