@@ -165,8 +165,8 @@ window.CATALOG = {
         { code: "D51", group: "MODULAR WALL SHELF", title: "S6-156 SHELF", specs: ["طول ۱۵۶ · عمق ۲۶", "استیل ضد زنگ"], details: ["براکت لازم برای طبقه‌ی اول: ۳"], desc: "قیمت نهایی قفسه = جمع قیمت طبقه‌های انتخابی + براکت‌های طبقه‌ی اول.", price: 28.5, img: "img/added/d03.jpg", w: 750, h: 1000 },
         { code: "D52", group: "MODULAR WALL SHELF", title: "S6-230 SHELF", specs: ["طول ۲۳۰ · عمق ۲۶", "استیل ضد زنگ"], details: ["براکت لازم برای طبقه‌ی اول: ۴"], desc: "قیمت نهایی قفسه = جمع قیمت طبقه‌های انتخابی + براکت‌های طبقه‌ی اول.", price: 39.5, img: "img/added/d03.jpg", w: 750, h: 1000 },
 
-        { code: "D53", group: "COLLABORATIONS", title: "JOOJE", type: "ابزار نوشتن / آبجکت", specs: ["بدنه ۴٫۸ سانتی‌متر · پایه ۷ × ۷ × ۳", "بدنه‌ی آلومینیوم، پایه‌ی چوبی"], designer: "وحید گودرزی", year: "۲۰۲۵", details: ["همکاری مفهومی: Art Researcher", "تولید: ادد"], price: 12.3, img: "img/added/d53.jpg", w: 823, h: 1000 },
-        { code: "D24", group: "COLLABORATIONS", title: "LIOR COMB", specs: ["۱۰ × ۶ سانتی‌متر · ضخامت ۳ میلی‌متر", "استیل ضد زنگ"], details: ["همکاری با Juniper"], price: 4.2, img: "img/added/d24.jpg", w: 750, h: 1000 }
+        { code: "D53", group: "COLLABORATIONS", title: "JOOJE", type: "ابزار نوشتن / آبجکت", specs: ["بدنه ۴٫۸ سانتی‌متر · پایه ۷ × ۷ × ۳", "بدنه‌ی آلومینیوم، پایه‌ی چوبی"], designer: "وحید گودرزی", year: "۲۰۲۵", details: ["همکاری مفهومی: Art Researcher", "تولید: ادد"], price: 12.3, img: "img/added/d53c.jpg", w: 1000, h: 1000 },
+        { code: "D24", group: "COLLABORATIONS", title: "LIOR COMB", specs: ["۱۰ × ۶ سانتی‌متر · ضخامت ۳ میلی‌متر", "استیل ضد زنگ"], details: ["همکاری با Juniper"], price: 4.2, img: "img/added/d24b.jpg", w: 1000, h: 1000 }
       ]
     },
     {
