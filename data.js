@@ -49,7 +49,7 @@ window.CATALOG = {
       layout: "grid",
       items: [
         { code: "A1",  title: "نیکزاد نجومی",  size: "۴۴ × ۶۰ سانتی‌متر",  price: 110, img: "img/art/a01.jpg", w: 683, h: 900 },
-        { code: "A2",  title: "فریدون آو",     size: "۳۸ × ۵۷ سانتی‌متر",  price: 150, img: "img/art/a02.jpg", w: 900, h: 600, sold: true },
+        { code: "A2",  title: "فریدون آو",     size: "۳۸ × ۵۷ سانتی‌متر", edition: "۱۱ از ۹۹", year: "۲۰۱۲", price: 150, img: "img/art/a02b.jpg", w: 1000, h: 697 },
         { code: "A3",  title: "نیکزاد نجومی",  size: "۴۴ × ۶۰ سانتی‌متر",  price: 80,  img: "img/art/a03.jpg", w: 600, h: 900 },
         { code: "A4",  title: "نیکزاد نجومی",  size: "۴۴ × ۶۰ سانتی‌متر",  price: 110, img: "img/art/a04.jpg", w: 900, h: 600 },
         { code: "A5",  title: "نیکزاد نجومی",  size: "۴۴ × ۶۰ سانتی‌متر",  price: 110, img: "img/art/a05.jpg", w: 737, h: 900 },
@@ -77,6 +77,7 @@ window.CATALOG = {
         { code: "F4", title: "فرامرز (هشوار)", size: "۱۳۰ × ۲۰۰ سانتی‌متر", year: "۲۰۲۱", price: 160, img: "img/art/f4.jpg", w: 660, h: 1000 },
         { code: "A37", title: "محمد فاسونکی", size: "۵۵ × ۷۵ سانتی‌متر", year: "۱۳۷۵", price: 250, img: "img/art/a37.jpg", w: 689, h: 1000 },
         { code: "A38", title: "مهدی حسینی", edition: "۳۷ از ۹۹", year: "۲۰۱۵", price: 18, img: "img/art/a38.jpg", w: 887, h: 1000 },
+        { code: "A39", title: "داریوش حسینی", price: 18, img: "img/art/a39.jpg", w: 724, h: 1000 },
         { code: "A24", group: "کالکشن زمستان سرگردان", title: "بیتا فیاضی",       size: "۲۷ × ۲۰ سانتی‌متر", price: 18, img: "img/art/a24.jpg", w: 640, h: 427 },
         { code: "A25", group: "کالکشن زمستان سرگردان", title: "فریدون آو",        size: "۲۷ × ۲۰ سانتی‌متر", price: 30, img: "img/art/a25.jpg", w: 1000, h: 715 },
         { code: "A26", group: "کالکشن زمستان سرگردان", title: "بهزاد حاتم",       size: "۲۰ × ۲۷ سانتی‌متر", price: 15, img: "img/art/a26.jpg", w: 462, h: 640 },
@@ -94,26 +95,6 @@ window.CATALOG = {
         { code: "Z2", group: "علیرضا عزیزی · DAR BE DAR", title: "علیرضا عزیزی", sub: "DBD-P03-A02", size: "۵۰ × ۵۰ سانتی‌متر", medium: "سیلک‌اسکرین", edition: "۵", price: 75, img: "img/azizi/z2.jpg", w: 1000, h: 1000 },
         { code: "Z3", group: "علیرضا عزیزی · DAR BE DAR", title: "علیرضا عزیزی", sub: "DBD-P03-A03", size: "۵۰ × ۵۰ سانتی‌متر", medium: "سیلک‌اسکرین", edition: "۴", price: 60, img: "img/azizi/z3.jpg", w: 1000, h: 995 },
         { code: "Z4", group: "علیرضا عزیزی · DAR BE DAR", title: "علیرضا عزیزی", sub: "DBD-P03-A04", size: "۵۰ × ۵۰ سانتی‌متر", medium: "سیلک‌اسکرین", edition: "۴", price: 80, img: "img/azizi/z4.jpg", w: 1000, h: 998 }
-      ]
-    },
-    {
-      id: "rugs",
-      accent: "#8c4a22", motif: "rug", tagline: "گبه و سفره‌ی دست‌باف",
-      nav: "فرش",
-      title: "فرش",
-      brand: "مجموعه‌ی ذوالفقاری ۱۳۵۰",
-      note: "گبه و سره",
-      logo: "img/brand/zolfaghari.png", logoW: 351, logoH: 200,
-      layout: "wide",
-      items: [
-        { code: "R1", title: "گبه شیراز چله پشم",            age: "۳۵ سال", size: "۱۰۶ × ۱۳۹", price: 118, img: "img/rugs/r01.jpg", w: 640, h: 427 },
-        { code: "R2", title: "گبه شیراز ترنج خطی",           age: "۵۰ سال", size: "۱۰۰ × ۱۹۰", price: 150, img: "img/rugs/r02.jpg", w: 640, h: 427 },
-        { code: "R3", title: "گبه قشقایی لاکی",              age: "نوبافت", size: "۱۷۴ × ۲۱۲",      price: 162, img: "img/rugs/r03.jpg", w: 640, h: 427 },
-        { code: "R4", title: "گبه شیراز ۲ ترنج",             age: "۷۰ سال", size: "۱۱۰ × ۱۷۰", price: 250, img: "img/rugs/r04.jpg", w: 640, h: 427 },
-        { code: "R5", title: "گبه شیراز نقش محرمات رنگی",    age: "۴۰ سال", size: "۱۶۰ × ۱۰۰", price: 137, img: "img/rugs/r05.jpg", w: 640, h: 427 },
-        { code: "R6", title: "گبه شیراز خشتی ریز",           age: "۷۰ سال", size: "۱۰۲ × ۱۴۶", price: 240, img: "img/rugs/r06.jpg", w: 640, h: 427 },
-        { code: "R7", title: "گبه نوبافت قشقایی طرح شیر سنگی", age: "نوبافت", size: "۱۵۰ × ۱۰۰",    price: 80,  img: "img/rugs/r07.jpg", w: 640, h: 427, sold: true },
-        { code: "R8", title: "سفره کامو نقش محرمات",          age: "۸۰ سال", size: "۱۲۰ × ۱۱۰", price: 250, img: "img/rugs/r08.jpg", w: 640, h: 427 }
       ]
     },
     {
@@ -261,7 +242,6 @@ window.CATALOG = {
     ["کووه", "COOH", "آبجکت‌های چوب راش و فلز"],
     ["هایا استودیو", "Haya Studio", "آثار هنری"],
     ["علیرضا عزیزی", "Alireza Azizi", "آثار چاپی"],
-    ["ذوالفقاری ۱۳۵۰", "Zolfaghari 1350", "فرش"],
     ["هشتاد و چهار", "84", "پوشاک"],          // املای فارسی منتظر تأیید
     ["د موک", "TheMoak", "عینک"],              // املای فارسی منتظر تأیید
     ["استودیو واریته", "Studio Variété", "پذیرایی"] // املای فارسی منتظر تأیید
