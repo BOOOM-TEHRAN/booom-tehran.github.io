@@ -50,7 +50,7 @@ window.CATALOG = {
       items: [
         { code: "A1",  title: "نیکزاد نجومی",  size: "۴۴ × ۶۰ سانتی‌متر",  price: 110, img: "img/art/a01.jpg", w: 683, h: 900 },
         { code: "A2",  title: "فریدون آو",     size: "۳۸ × ۵۷ سانتی‌متر", edition: "۱۱ از ۹۹", year: "۲۰۱۲", price: 150, img: "img/art/a02b.jpg", w: 1000, h: 697 },
-        { code: "A3",  title: "نیکزاد نجومی",  size: "۴۴ × ۶۰ سانتی‌متر",  price: 80,  img: "img/art/a03.jpg", w: 600, h: 900 },
+        { code: "A3",  title: "نیکزاد نجومی",  size: "۴۴ × ۶۰ سانتی‌متر",  price: 80,  img: "img/art/a03.jpg", w: 600, h: 900, sold: true },
         { code: "A4",  title: "نیکزاد نجومی",  size: "۴۴ × ۶۰ سانتی‌متر",  price: 110, img: "img/art/a04.jpg", w: 900, h: 600 },
         { code: "A5",  title: "نیکزاد نجومی",  size: "۴۴ × ۶۰ سانتی‌متر",  price: 110, img: "img/art/a05.jpg", w: 737, h: 900 },
         { code: "A6",  title: "نیکزاد نجومی",  size: "۷۶ × ۵۶ سانتی‌متر",  price: 500, img: "img/art/a06.jpg", w: 655, h: 900 },
