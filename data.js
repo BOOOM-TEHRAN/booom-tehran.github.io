@@ -127,13 +127,7 @@ window.CATALOG = {
       items: [
         { code: "D1",  title: "NEW SOFA",                 specs: ["۱۴۶ × ۷۵ · ارتفاع ۵۰"],                                           price: 210, img: "img/added/d01.jpg", w: 1000, h: 667 },
         { code: "D2",  title: "4-LEVEL STAND",            specs: ["۱۲۰ × ۳۰ · ارتفاع ۸۵", "استیل ضد زنگ"],                            price: 85,  img: "img/added/d02.jpg", w: 1000, h: 1000 },
-        { code: "D3",  title: "MODULAR SHELF",            specs: ["استیل ضد زنگ"],                                                   price: 210, img: "img/added/d03.jpg", w: 750,  h: 1000 },
-        { code: "D4",  title: "MODULAR SHELF",            specs: ["طبقه‌ها: ۱ × ۱۵۶، ۱ × ۲۳۰، ۴ × ۸۲ سانتی‌متر", "استیل ضد زنگ"],    price: 154, img: "img/added/d04.jpg", w: 1000, h: 1000 },
-        { code: "D5",  title: "MODULAR SHELF",            specs: ["طبقه‌ها: ۳ × ۸۲، ۱ × ۲۳۰، ۲ × ۱۵۶ سانتی‌متر", "استیل ضد زنگ"],    price: 162, img: "img/added/d05.jpg", w: 1000, h: 1000 },
-        { code: "D6",  title: "MODULAR SHELF",            specs: ["طبقه‌ها: ۲ × ۱۲۰، ۱ × ۶۴ سانتی‌متر", "استیل ضد زنگ"],              price: 64,  img: "img/added/d06.jpg", w: 1000, h: 667 },
         { code: "D7",  title: "CYLINDER COFFEE",          specs: ["۷۸ × ۳۰", "استیل ضد زنگ"],                                         price: 95,  img: "img/added/d07.jpg", w: 1000, h: 667 },
-        { code: "D8",  title: "JOINT COFFEE",             specs: ["۱۰۰ × ۱۰۰ × ۳۰", "استیل ضد زنگ"],                                  price: 120, img: "img/added/d08.jpg", w: 1000, h: 667 },
-        { code: "D9",  title: "JOINT DINING",             specs: ["۲۰۰ × ۱۰۰ × ۷۵", "استیل ضد زنگ"],                                  price: 195, img: "img/added/d09.jpg", w: 1000, h: 667 },
         { code: "D10", title: "HANGING MIRROR OBJECT",    specs: ["۹۰ × ۳۰", "استیل ضد زنگ"],                                         price: 60,  img: "img/added/d10.jpg", w: 667,  h: 1000 },
         { code: "D11", title: "CUBE TV CONSOLE",          specs: ["۲۱۳ × ۴۰ × ۳۵", "استیل ضد زنگ"],                                   price: 145, img: "img/added/d11.jpg", w: 1000, h: 750 },
         { code: "D12", title: "CURVED MIRROR",            specs: ["استیل ضد زنگ"],                                                   price: 98,  img: "img/added/d12.jpg", w: 750,  h: 1000 },
@@ -143,11 +137,58 @@ window.CATALOG = {
         { code: "D17", title: "ADDED PLAY TIC TAC TOE",   specs: [],                                                                 price: 45,  img: "img/added/d17.jpg", w: 750,  h: 1000 },
         { code: "D18", title: "STRIPED SEAT",             specs: ["۱۸۰ × ۴۵ · ارتفاع ۵۰", "فلز آبکاری‌شده"],                          price: 120, img: "img/added/d18.jpg", w: 1000, h: 750 },
         { code: "D19", title: "ADDED PLAY PING",          specs: ["۱۸۶ × ۹۰", "استیل ضد زنگ"],                                        price: 195, img: "img/added/d19.jpg", w: 1000, h: 667 },
-        { code: "D23", title: "BOOK HOLDER",              specs: ["۲۵ × ۲۵ · ارتفاع ۲۲", "استیل"],                                    price: 6,   img: "img/added/d23.jpg", w: 560, h: 560 },
-        { code: "D24", title: "LIOR COMB",                specs: ["استیل ضد زنگ"],                                                   price: 4.2, img: "img/added/d24.jpg", w: 750, h: 1000 },
+        { code: "D23", title: "BOOK HOLDER",              specs: ["۲۵ × ۲۵ · ارتفاع ۲۲", "استیل"],                                    price: 6,   img: "img/added/d23b.jpg", w: 1000, h: 1000 },
         { code: "D20", group: "WASSILY CHAIR FAMILY", title: "ARMCHAIR",    specs: ["رنگ‌ها: مشکی و نارنجی"], price: 85,  img: "img/added/d20.jpg", w: 1000, h: 667 },
         { code: "D21", group: "WASSILY CHAIR FAMILY", title: "TABLE CHAIR", specs: ["رنگ‌ها: مشکی و نارنجی"], price: 80,  img: "img/added/d21.jpg", w: 914,  h: 1000 },
-        { code: "D22", group: "WASSILY CHAIR FAMILY", title: "THE WASSILY", specs: ["رنگ‌ها: مشکی و نارنجی"], price: 110, img: "img/added/d22.jpg", w: 667,  h: 1000 }
+        { code: "D22", group: "WASSILY CHAIR FAMILY", title: "THE WASSILY", specs: ["رنگ‌ها: مشکی و نارنجی"], price: 110, img: "img/added/d22.jpg", w: 667,  h: 1000 },
+
+        // ── از کاتالوگ ADDED OCTOBER (آذر ۱۴۰۵) ──
+        // سری وایرفریم: قیمت کارت برای نسخه‌ی کروم است (همان که در عکس است)؛ قیمت رنگی در مشخصات آمده
+        { code: "D25", group: "WIREFRAME SERIES", title: "STANDARD-M",      specs: ["۳۵ × ۳۵ · ارتفاع ۳۵", "کروم", "رنگی: ۸٬۹۰۰٬۰۰۰ تومان"],   details: ["رنگ‌ها: کرم، کبالتی، آبی ابری، مشکی، قرمز، کروم"], price: 9.9,  img: "img/added/d25.jpg", w: 1000, h: 1000 },
+        { code: "D26", group: "WIREFRAME SERIES", title: "STANDARD-L",      specs: ["۷۰ × ۳۵ · ارتفاع ۳۵", "کروم", "رنگی: ۱۲٬۹۰۰٬۰۰۰ تومان"],  details: ["رنگ‌ها: کرم، کبالتی، آبی ابری، مشکی، قرمز، کروم"], price: 14.5, img: "img/added/d26.jpg", w: 1000, h: 1000 },
+        { code: "D27", group: "WIREFRAME SERIES", title: "STANDARD-M-HALF", specs: ["۳۵ × ۳۵ · ارتفاع ۱۷٫۵", "کروم", "رنگی: ۷٬۹۰۰٬۰۰۰ تومان"], details: ["رنگ‌ها: کرم، کبالتی، آبی ابری، مشکی، قرمز، کروم"], price: 8.9,  img: "img/added/d27.jpg", w: 1000, h: 1000 },
+        { code: "D28", group: "WIREFRAME SERIES", title: "SLIM-L",          specs: ["۷۰ × ۲۷ · ارتفاع ۱۷٫۵", "کروم", "رنگی: ۹٬۱۰۰٬۰۰۰ تومان"], details: ["مناسب نصب روی دیوار", "رنگ‌ها: کرم، کبالتی، آبی ابری، مشکی، قرمز، کروم"], price: 10.1, img: "img/added/d28.jpg", w: 1000, h: 1000 },
+        { code: "D29", group: "WIREFRAME SERIES", title: "SLIM-L-HALF",     specs: ["۳۵ × ۲۷ · ارتفاع ۱۷٫۵", "کروم", "رنگی: ۷٬۳۰۰٬۰۰۰ تومان"], details: ["مناسب نصب روی دیوار", "رنگ‌ها: کرم، کبالتی، آبی ابری، مشکی، قرمز، کروم"], price: 8.3,  img: "img/added/d29.jpg", w: 1000, h: 1000 },
+
+        { code: "D30", group: "COSMOS FAMILY", title: "COSMOS STOOL", sub: "رنگی", specs: ["۴۳ × ۲۷ · ارتفاع ۴۶", "لوله‌ی آهنی با رنگ الکترواستاتیک"],  details: ["رنگ‌ها: کرم، مشکی، کبالتی، قرمز، سبز تیره، آبی ابری، زیتونی، نارنجی"], price: 11.1, img: "img/added/d30.jpg", w: 1000, h: 1000 },
+        { code: "D31", group: "COSMOS FAMILY", title: "COSMOS STOOL", sub: "استیل", specs: ["۴۳ × ۲۷ · ارتفاع ۴۶", "استیل"],                                 price: 32,   img: "img/added/d31.jpg", w: 1000, h: 1000 },
+        { code: "D32", group: "COSMOS FAMILY", title: "COSMOS BENCH", sub: "رنگی", specs: ["۱۱۴ × ۲۷ · ارتفاع ۴۶", "لوله‌ی آهنی با رنگ الکترواستاتیک"], details: ["رنگ‌ها: کرم، مشکی، کبالتی، قرمز، سبز تیره، آبی ابری، زیتونی، نارنجی"], price: 15.9, img: "img/added/d32.jpg", w: 1000, h: 1000 },
+        { code: "D33", group: "COSMOS FAMILY", title: "COSMOS BENCH", sub: "استیل", specs: ["۱۱۴ × ۲۷ · ارتفاع ۴۶", "استیل"],                                price: null, img: "img/added/d33.jpg", w: 1000, h: 1000 },
+
+        { code: "D34", group: "STOOL · STORAGE · STRUCTURE", title: "TANK STOOL",       specs: ["۳۰ × ۳۵ · ارتفاع ۴۵", "آهن با رنگ الکترواستاتیک", "نسخه‌ی استیل: ۳۶٬۰۰۰٬۰۰۰ تومان"], details: ["رنگ‌ها: کبالتی، مشکی، کرم، قرمز، نارنجی، زیتونی"], price: 12.1, img: "img/added/d34.jpg", w: 823, h: 1000 },
+        { code: "D35", group: "STOOL · STORAGE · STRUCTURE", title: "MAGAZINE RACK",    specs: ["۳۳ × ۳۳ · ارتفاع ۴۰", "آهن با رنگ الکترواستاتیک"],                                   details: ["رنگ‌ها: کبالتی، مشکی، کرم، قرمز، نارنجی، زیتونی"], price: 13.5, img: "img/added/d35.jpg", w: 823, h: 1000 },
+        { code: "D36", group: "STOOL · STORAGE · STRUCTURE", title: "A-B-C SIDE TABLE", specs: ["۶۰ × ۳۵ · ارتفاع ۲۵", "آهن با رنگ الکترواستاتیک و استیل ضد زنگ"],                     details: ["رنگ‌ها: کرم، کبالتی، نارنجی، زرد لیمویی"], price: null, img: "img/added/d36.jpg", w: 823, h: 1000 },
+
+        { code: "D37", group: "INFINITY MIRROR", title: "INFINITY MIRROR", sub: "PETITE", specs: ["ارتفاع ۲۷ · عرض ۵۷", "تخته‌چندلایی رنگ‌شده"],  details: ["رنگ‌ها: کرم، مشکی، کبالتی، قرمز، سبز، زرد، نارنجی"], price: 10.9, img: "img/added/d37.jpg", w: 1000, h: 1000 },
+        { code: "D38", group: "INFINITY MIRROR", title: "INFINITY MIRROR", sub: "MEDIUM", specs: ["ارتفاع ۴۰ · عرض ۷۰", "تخته‌چندلایی رنگ‌شده"],  details: ["رنگ‌ها: کرم، مشکی، کبالتی، قرمز، سبز، زرد، نارنجی"], price: 15.5, img: "img/added/d38.jpg", w: 1000, h: 1000 },
+        { code: "D39", group: "INFINITY MIRROR", title: "INFINITY MIRROR", sub: "PUFF",   specs: ["ارتفاع ۶۰ · عرض ۱۰۰", "تخته‌چندلایی رنگ‌شده"], details: ["رنگ‌ها: کرم، مشکی، کبالتی، قرمز، سبز، زرد، نارنجی"], price: 18.5, img: "img/added/d39.jpg", w: 1000, h: 1000 },
+
+        { code: "D40", group: "TRIO / DUO STAND", title: "TRIO STAND", specs: ["۴۰ × ۳۰ · ارتفاع ۸۲", "استیل ضد زنگ"], price: 35.9, img: "img/added/d40.jpg", w: 1000, h: 1000 },
+        { code: "D41", group: "TRIO / DUO STAND", title: "DUO STAND",  specs: ["۴۰ × ۳۰ · ارتفاع ۴۲", "استیل ضد زنگ"], price: 24.9, img: "img/added/d41.jpg", w: 1000, h: 1000 },
+
+        { code: "D42", group: "ST-FRAME FAMILY", title: "ST SIDE TABLE",     specs: ["۳۰ × ۳۰ · ارتفاع ۳۰", "استیل ضد زنگ"],   price: 33.9, img: "img/added/d42.jpg", w: 1000, h: 1000 },
+        { code: "D43", group: "ST-FRAME FAMILY", title: "ST COFFEE TABLE-S", specs: ["۱۰۰ × ۱۰۰ · ارتفاع ۳۰", "استیل ضد زنگ"], price: 99.9, img: "img/added/d43.jpg", w: 1000, h: 1000 },
+        { code: "D44", group: "ST-FRAME FAMILY", title: "ST COFFEE TABLE-R", specs: ["۱۲۴ × ۵۰ · ارتفاع ۳۰", "استیل ضد زنگ"],  price: 93.9, img: "img/added/d44.jpg", w: 1000, h: 1000 },
+
+        { code: "D45", group: "JOINT FAMILY", title: "JOINT DINING", specs: ["۲۲۰ × ۱۰۰ × ۷۵", "استیل ضد زنگ"], price: 210, img: "img/added/d09.jpg", w: 1000, h: 667 },
+        { code: "D9",  group: "JOINT FAMILY", title: "JOINT DINING", specs: ["۲۰۰ × ۱۰۰ × ۷۵", "استیل ضد زنگ"], price: 195, img: "img/added/d09.jpg", w: 1000, h: 667 },
+        { code: "D8",  group: "JOINT FAMILY", title: "JOINT COFFEE", specs: ["۱۰۰ × ۱۰۰ × ۳۰", "استیل ضد زنگ"], price: 120, img: "img/added/d08.jpg", w: 1000, h: 667 },
+        { code: "D46", group: "JOINT FAMILY", title: "JOINT BOX",    specs: ["۴۶ × ۴۱ · ارتفاع ۸۳", "استیل ضد زنگ"], price: 85, img: "img/added/d46.jpg", w: 1000, h: 1000 },
+
+        // قفسه‌ی دیواری ماژولار: D3 تا D6 ترکیب‌های آماده‌اند؛ D47 تا D52 قطعه‌های جدا طبق کاتالوگ
+        { code: "D3",  group: "MODULAR WALL SHELF", title: "MODULAR SHELF", specs: ["استیل ضد زنگ"],                                                price: 210, img: "img/added/d03.jpg", w: 750,  h: 1000 },
+        { code: "D4",  group: "MODULAR WALL SHELF", title: "MODULAR SHELF", specs: ["طبقه‌ها: ۱ × ۱۵۶، ۱ × ۲۳۰، ۴ × ۸۲ سانتی‌متر", "استیل ضد زنگ"], price: 154, img: "img/added/d04.jpg", w: 1000, h: 1000 },
+        { code: "D5",  group: "MODULAR WALL SHELF", title: "MODULAR SHELF", specs: ["طبقه‌ها: ۳ × ۸۲، ۱ × ۲۳۰، ۲ × ۱۵۶ سانتی‌متر", "استیل ضد زنگ"], price: 162, img: "img/added/d05.jpg", w: 1000, h: 1000 },
+        { code: "D6",  group: "MODULAR WALL SHELF", title: "MODULAR SHELF", specs: ["طبقه‌ها: ۲ × ۱۲۰، ۱ × ۶۴ سانتی‌متر", "استیل ضد زنگ"],           price: 64,  img: "img/added/d06.jpg", w: 1000, h: 667 },
+        { code: "D47", group: "MODULAR WALL SHELF", title: "S6 BRACKET",   specs: ["ارتفاع ۲۳", "قیمت هر عدد"],                    desc: "قیمت نهایی قفسه = جمع قیمت طبقه‌های انتخابی + براکت‌های طبقه‌ی اول. براکت فقط برای طبقه‌ی اول حساب می‌شود.", price: 0.9,  img: "img/added/d03.jpg", w: 750, h: 1000 },
+        { code: "D48", group: "MODULAR WALL SHELF", title: "S6-64 SHELF",  specs: ["طول ۶۴ · عمق ۲۶", "استیل ضد زنگ"], details: ["براکت لازم برای طبقه‌ی اول: ۲"], desc: "قیمت نهایی قفسه = جمع قیمت طبقه‌های انتخابی + براکت‌های طبقه‌ی اول.", price: 17.9, img: "img/added/d03.jpg", w: 750, h: 1000 },
+        { code: "D49", group: "MODULAR WALL SHELF", title: "S6-82 SHELF",  specs: ["طول ۸۲ · عمق ۲۶", "استیل ضد زنگ"], details: ["براکت لازم برای طبقه‌ی اول: ۲"], desc: "قیمت نهایی قفسه = جمع قیمت طبقه‌های انتخابی + براکت‌های طبقه‌ی اول.", price: 20.9, img: "img/added/d03.jpg", w: 750, h: 1000 },
+        { code: "D50", group: "MODULAR WALL SHELF", title: "S6-120 SHELF", specs: ["طول ۱۲۰ · عمق ۲۶", "استیل ضد زنگ"], details: ["براکت لازم برای طبقه‌ی اول: ۳"], desc: "قیمت نهایی قفسه = جمع قیمت طبقه‌های انتخابی + براکت‌های طبقه‌ی اول.", price: 21.9, img: "img/added/d03.jpg", w: 750, h: 1000 },
+        { code: "D51", group: "MODULAR WALL SHELF", title: "S6-156 SHELF", specs: ["طول ۱۵۶ · عمق ۲۶", "استیل ضد زنگ"], details: ["براکت لازم برای طبقه‌ی اول: ۳"], desc: "قیمت نهایی قفسه = جمع قیمت طبقه‌های انتخابی + براکت‌های طبقه‌ی اول.", price: 28.5, img: "img/added/d03.jpg", w: 750, h: 1000 },
+        { code: "D52", group: "MODULAR WALL SHELF", title: "S6-230 SHELF", specs: ["طول ۲۳۰ · عمق ۲۶", "استیل ضد زنگ"], details: ["براکت لازم برای طبقه‌ی اول: ۴"], desc: "قیمت نهایی قفسه = جمع قیمت طبقه‌های انتخابی + براکت‌های طبقه‌ی اول.", price: 39.5, img: "img/added/d03.jpg", w: 750, h: 1000 },
+
+        { code: "D53", group: "COLLABORATIONS", title: "JOOJE", type: "ابزار نوشتن / آبجکت", specs: ["بدنه ۴٫۸ سانتی‌متر · پایه ۷ × ۷ × ۳", "بدنه‌ی آلومینیوم، پایه‌ی چوبی"], designer: "وحید گودرزی", year: "۲۰۲۵", details: ["همکاری مفهومی: Art Researcher", "تولید: ادد"], price: 12.3, img: "img/added/d53.jpg", w: 823, h: 1000 },
+        { code: "D24", group: "COLLABORATIONS", title: "LIOR COMB", specs: ["۱۰ × ۶ سانتی‌متر · ضخامت ۳ میلی‌متر", "استیل ضد زنگ"], details: ["همکاری با Juniper"], price: 4.2, img: "img/added/d24.jpg", w: 750, h: 1000 }
       ]
     },
     {
