@@ -140,6 +140,7 @@ window.CATALOG = {
         { code: "D37", group: "INFINITY MIRROR", title: "INFINITY MIRROR", sub: "PETITE", specs: ["ارتفاع ۲۷ · عرض ۵۷", "تخته‌چندلایی رنگ‌شده"],  details: ["رنگ‌ها: کرم، مشکی، کبالتی، قرمز، سبز، زرد، نارنجی"], price: 10.9, img: "img/added/d37.jpg", w: 1000, h: 1000 },
         { code: "D38", group: "INFINITY MIRROR", title: "INFINITY MIRROR", sub: "MEDIUM", specs: ["ارتفاع ۴۰ · عرض ۷۰", "تخته‌چندلایی رنگ‌شده"],  details: ["رنگ‌ها: کرم، مشکی، کبالتی، قرمز، سبز، زرد، نارنجی"], price: 15.5, img: "img/added/d38.jpg", w: 1000, h: 1000 },
         { code: "D39", group: "INFINITY MIRROR", title: "INFINITY MIRROR", sub: "PUFF",   specs: ["ارتفاع ۶۰ · عرض ۱۰۰", "تخته‌چندلایی رنگ‌شده"], details: ["رنگ‌ها: کرم، مشکی، کبالتی، قرمز، سبز، زرد، نارنجی"], price: 18.5, img: "img/added/d39.jpg", w: 1000, h: 1000 },
+        { code: "D54", group: "INFINITY MIRROR", title: "INFINITY MIRROR", sub: "STAINLESS STEEL", specs: ["استیل ضد زنگ"], price: 49, img: "img/added/d54.jpg", w: 1000, h: 1000 },
 
         { code: "D40", group: "TRIO / DUO STAND", title: "TRIO STAND", specs: ["۴۰ × ۳۰ · ارتفاع ۸۲", "استیل ضد زنگ"], price: 35.9, img: "img/added/d40.jpg", w: 1000, h: 1000 },
         { code: "D41", group: "TRIO / DUO STAND", title: "DUO STAND",  specs: ["۴۰ × ۳۰ · ارتفاع ۴۲", "استیل ضد زنگ"], price: 24.9, img: "img/added/d41.jpg", w: 1000, h: 1000 },
@@ -153,17 +154,11 @@ window.CATALOG = {
         { code: "D8",  group: "JOINT FAMILY", title: "JOINT COFFEE", specs: ["۱۰۰ × ۱۰۰ × ۳۰", "استیل ضد زنگ"], price: 120, img: "img/added/d08.jpg", w: 1000, h: 667 },
         { code: "D46", group: "JOINT FAMILY", title: "JOINT BOX",    specs: ["۴۶ × ۴۱ · ارتفاع ۸۳", "استیل ضد زنگ"], price: 85, img: "img/added/d46.jpg", w: 1000, h: 1000 },
 
-        // قفسه‌ی دیواری ماژولار: D3 تا D6 ترکیب‌های آماده‌اند؛ D47 تا D52 قطعه‌های جدا طبق کاتالوگ
+        // قفسه‌ی دیواری ماژولار: D3 تا D6 ترکیب‌های آماده‌اند
         { code: "D3",  group: "MODULAR WALL SHELF", title: "MODULAR SHELF", specs: ["استیل ضد زنگ"],                                                price: 210, img: "img/added/d03.jpg", w: 750,  h: 1000 },
         { code: "D4",  group: "MODULAR WALL SHELF", title: "MODULAR SHELF", specs: ["طبقه‌ها: ۱ × ۱۵۶، ۱ × ۲۳۰، ۴ × ۸۲ سانتی‌متر", "استیل ضد زنگ"], price: 154, img: "img/added/d04.jpg", w: 1000, h: 1000 },
         { code: "D5",  group: "MODULAR WALL SHELF", title: "MODULAR SHELF", specs: ["طبقه‌ها: ۳ × ۸۲، ۱ × ۲۳۰، ۲ × ۱۵۶ سانتی‌متر", "استیل ضد زنگ"], price: 162, img: "img/added/d05.jpg", w: 1000, h: 1000 },
         { code: "D6",  group: "MODULAR WALL SHELF", title: "MODULAR SHELF", specs: ["طبقه‌ها: ۲ × ۱۲۰، ۱ × ۶۴ سانتی‌متر", "استیل ضد زنگ"],           price: 64,  img: "img/added/d06.jpg", w: 1000, h: 667 },
-        { code: "D47", group: "MODULAR WALL SHELF", title: "S6 BRACKET",   specs: ["ارتفاع ۲۳", "قیمت هر عدد"],                    desc: "قیمت نهایی قفسه = جمع قیمت طبقه‌های انتخابی + براکت‌های طبقه‌ی اول. براکت فقط برای طبقه‌ی اول حساب می‌شود.", price: 0.9,  img: "img/added/d03.jpg", w: 750, h: 1000 },
-        { code: "D48", group: "MODULAR WALL SHELF", title: "S6-64 SHELF",  specs: ["طول ۶۴ · عمق ۲۶", "استیل ضد زنگ"], details: ["براکت لازم برای طبقه‌ی اول: ۲"], desc: "قیمت نهایی قفسه = جمع قیمت طبقه‌های انتخابی + براکت‌های طبقه‌ی اول.", price: 17.9, img: "img/added/d03.jpg", w: 750, h: 1000 },
-        { code: "D49", group: "MODULAR WALL SHELF", title: "S6-82 SHELF",  specs: ["طول ۸۲ · عمق ۲۶", "استیل ضد زنگ"], details: ["براکت لازم برای طبقه‌ی اول: ۲"], desc: "قیمت نهایی قفسه = جمع قیمت طبقه‌های انتخابی + براکت‌های طبقه‌ی اول.", price: 20.9, img: "img/added/d03.jpg", w: 750, h: 1000 },
-        { code: "D50", group: "MODULAR WALL SHELF", title: "S6-120 SHELF", specs: ["طول ۱۲۰ · عمق ۲۶", "استیل ضد زنگ"], details: ["براکت لازم برای طبقه‌ی اول: ۳"], desc: "قیمت نهایی قفسه = جمع قیمت طبقه‌های انتخابی + براکت‌های طبقه‌ی اول.", price: 21.9, img: "img/added/d03.jpg", w: 750, h: 1000 },
-        { code: "D51", group: "MODULAR WALL SHELF", title: "S6-156 SHELF", specs: ["طول ۱۵۶ · عمق ۲۶", "استیل ضد زنگ"], details: ["براکت لازم برای طبقه‌ی اول: ۳"], desc: "قیمت نهایی قفسه = جمع قیمت طبقه‌های انتخابی + براکت‌های طبقه‌ی اول.", price: 28.5, img: "img/added/d03.jpg", w: 750, h: 1000 },
-        { code: "D52", group: "MODULAR WALL SHELF", title: "S6-230 SHELF", specs: ["طول ۲۳۰ · عمق ۲۶", "استیل ضد زنگ"], details: ["براکت لازم برای طبقه‌ی اول: ۴"], desc: "قیمت نهایی قفسه = جمع قیمت طبقه‌های انتخابی + براکت‌های طبقه‌ی اول.", price: 39.5, img: "img/added/d03.jpg", w: 750, h: 1000 },
 
         { code: "D53", group: "COLLABORATIONS", title: "JOOJE", type: "ابزار نوشتن / آبجکت", specs: ["بدنه ۴٫۸ سانتی‌متر · پایه ۷ × ۷ × ۳", "بدنه‌ی آلومینیوم، پایه‌ی چوبی"], designer: "وحید گودرزی", year: "۲۰۲۵", details: ["همکاری مفهومی: Art Researcher", "تولید: ادد"], price: 12.3, img: "img/added/d53c.jpg", w: 1000, h: 1000 },
         { code: "D24", group: "COLLABORATIONS", title: "LIOR COMB", specs: ["۱۰ × ۶ سانتی‌متر · ضخامت ۳ میلی‌متر", "استیل ضد زنگ"], details: ["همکاری با Juniper"], price: 4.2, img: "img/added/d24b.jpg", w: 1000, h: 1000 }
