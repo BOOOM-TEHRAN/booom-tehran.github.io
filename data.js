@@ -74,7 +74,7 @@ window.CATALOG = {
         { code: "F2", title: "فرامرز (هشوار)", size: "A4", year: "۱۴۰۴",                   price: 20,  img: "img/art/f2.jpg", w: 761, h: 1000 },
         { code: "F3", title: "فرامرز (هشوار)", size: "۴۰ × ۳۰ سانتی‌متر", year: "۱۴۰۴",   price: 32,  img: "img/art/f3.jpg", w: 784, h: 1000 },
         { code: "F4", title: "فرامرز (هشوار)", size: "۱۳۰ × ۲۰۰ سانتی‌متر", year: "۲۰۲۱", price: 160, img: "img/art/f4.jpg", w: 660, h: 1000 },
-        { code: "A37", title: "محمد فاسونکی", size: "۵۵ × ۷۵ سانتی‌متر", year: "۱۳۷۵", price: 250, img: "img/art/a37.jpg", w: 689, h: 1000 },
+        { code: "A37", title: "محمد فاسونکی", size: "۵۵ × ۷۵ سانتی‌متر", year: "۱۳۷۵", price: 250, img: "img/art/a37.jpg", w: 689, h: 1000, sold: true },
         { code: "A38", title: "مهدی حسینی", edition: "۳۷ از ۹۹", year: "۲۰۱۵", price: 18, img: "img/art/a38.jpg", w: 887, h: 1000 },
         { code: "A39", title: "داریوش حسینی", price: 18, img: "img/art/a39.jpg", w: 724, h: 1000 },
         { code: "A24", group: "کالکشن زمستان سرگردان", title: "بیتا فیاضی",       size: "۲۷ × ۲۰ سانتی‌متر", price: 18, img: "img/art/a24.jpg", w: 640, h: 427 },
