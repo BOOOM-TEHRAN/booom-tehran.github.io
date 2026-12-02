@@ -58,7 +58,7 @@ window.CATALOG = {
         { code: "A9",  title: "فرشید ملکی",    size: "۷۶ × ۵۷ سانتی‌متر",  price: 70,  img: "img/art/a09.jpg", w: 900, h: 671 },
         { code: "A10", title: "فریدون آو",     size: "۷۶ × ۵۷ سانتی‌متر",  price: 320, img: "img/art/a10.jpg", w: 900, h: 673 },
         { code: "A11", title: "فریدون آو",     size: "۷۶ × ۵۷ سانتی‌متر",  price: 320, img: "img/art/a11.jpg", w: 900, h: 669 },
-        { code: "A12", title: "مسلمیان",       size: "۷۶ × ۵۶ سانتی‌متر",  price: 140, img: "img/art/a12.jpg", w: 670, h: 900 },
+        { code: "A12", title: "مسلمیان",       size: "۷۶ × ۵۶ سانتی‌متر",  price: 170, img: "img/art/a12.jpg", w: 670, h: 900 },
         { code: "A13", title: "علی نصیر",      size: "۷۶ × ۵۶ سانتی‌متر",  price: 90,  img: "img/art/a13.jpg", w: 599, h: 900, sold: true },
         { code: "A14", title: "قباد شیوا",     name: "پوستر تئاتر جهان سوم",     size: "۷۶ × ۵۶ سانتی‌متر",  price: 100, img: "img/art/a14.jpg", w: 642, h: 900 },
         { code: "A15", title: "نیکزاد نجومی",  size: "۵۰ × ۷۰ سانتی‌متر",  price: 150, img: "img/art/a15.jpg", w: 645, h: 900 },
