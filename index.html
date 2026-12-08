@@ -57,7 +57,7 @@
   .s-open svg { color: var(--navy); flex: none; }
   .quick ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
   .quick li:last-child:nth-child(odd) { grid-column: 1 / -1; }
-  @media (min-width: 700px) { .quick ul { grid-template-columns: repeat(5, 1fr); } .quick li:last-child:nth-child(odd) { grid-column: auto; } }
+  @media (min-width: 700px) { .quick ul { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 1fr; } .quick li:last-child:nth-child(odd) { grid-column: auto; } }
   .cam { margin-top: 12px; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 64px; padding: 10px 20px; border-radius: 16px; background: var(--navy); color: var(--cream); text-decoration: none; box-shadow: 0 8px 22px rgba(14, 36, 66, .18); }
   .cam-t { display: flex; flex-direction: column; line-height: 1.55; }
   .cam b { font-size: 16px; font-weight: 800; }
