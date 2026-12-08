@@ -59,7 +59,7 @@ window.CATALOG = {
         { code: "A10", title: "فریدون آو",     size: "۷۶ × ۵۷ سانتی‌متر",  price: 320, img: "img/art/a10.jpg", w: 900, h: 673 },
         { code: "A11", title: "فریدون آو",     size: "۷۶ × ۵۷ سانتی‌متر",  price: 320, img: "img/art/a11.jpg", w: 900, h: 669 },
         { code: "A12", title: "مسلمیان",       size: "۷۶ × ۵۶ سانتی‌متر",  price: 170, img: "img/art/a12.jpg", w: 670, h: 900 },
-        { code: "A13", title: "علی نصیر",      size: "۷۶ × ۵۶ سانتی‌متر",  price: 90,  img: "img/art/a13.jpg", w: 599, h: 900, sold: true },
+        { code: "A13", title: "علی نصیر",      size: "۷۶ × ۵۶ سانتی‌متر",  price: 90,  img: "img/art/a13.jpg", w: 599, h: 900 },
         { code: "A14", title: "قباد شیوا",     name: "پوستر تئاتر جهان سوم",     size: "۷۶ × ۵۶ سانتی‌متر",  price: 100, img: "img/art/a14.jpg", w: 642, h: 900 },
         { code: "A15", title: "نیکزاد نجومی",  size: "۵۰ × ۷۰ سانتی‌متر",  price: 150, img: "img/art/a15.jpg", w: 645, h: 900 },
         { code: "A16", title: "فرشید مثقالی",  name: "پوستر فیلم دار",           size: "۱۰۰ × ۷۰ سانتی‌متر", price: 180, img: "img/art/a16.jpg", w: 625, h: 900 },
@@ -198,6 +198,7 @@ window.CATALOG = {
         { code: "M21", title: "Crystal Candle Holder",                        specs: ["قیمت هر عدد"],            price: 30,  img: "img/maghaaze/m21.jpg", w: 1000, h: 500 },
         { code: "M22", title: "Seletti Ceiling Lighting",                     specs: [],                         price: 40,  img: "img/maghaaze/m22.jpg", w: 616,  h: 462 },
         { code: "M23", title: "Seletti Table Lamp",                           specs: [],                         price: 40,  img: "img/maghaaze/m23.jpg", w: 334,  h: 552 },
+        { code: "M24", title: "آرش نظری", sub: "بدون عنوان", specs: ["۱۰۰ × ۱۷۰ سانتی‌متر", "چاپ دیجیتال روی استیل ضد زنگ", "سال تولید ۲۰۱۱"], price: null, priceText: ["۶٬۰۰۰", "دلار"], img: "img/maghaaze/m24.jpg", w: 1000, h: 588 },
         { code: "M25", title: "Devialet Phantom I 108 dB Gold", specs: ["Devialet", "Contemporary"], price: null, priceText: ["۲٬۰۰۰", "دلار"], img: "img/maghaaze/m25.jpg", w: 979, h: 800, sold: true }
       ]
     },
