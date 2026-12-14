@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>BOOOM · فهرست قیمت</title>
-<meta name="description" content="بوم · فهرست قیمت آثار هنری و آبجکت‌های برندهای حاضر در بوم">
+<meta name="description" content="Then again — سه روز با موسیقی و اشیای وینتیج در بوووم · ۲۵ تا ۲۷ آذر، ساعت ۱۶ تا ۲۲ · فهرست قیمت برندهای بوووم">
 <meta name="theme-color" content="#f7f3e8">
 <link rel="preload" href="fonts/Vazirmatn-var.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -50,6 +50,24 @@
   .stmt { margin-top: 10px; padding-top: 12px; border-top: 2px solid var(--navy); }
   .stmt p { margin: 0 0 8px; font-size: 13.5px; line-height: 1.9; color: var(--ink); max-width: 68ch; }
   .stmt p:last-child { margin-bottom: 0; }
+  /* current event */
+  .ev { margin-top: 12px; padding: 14px 16px 16px; background: var(--navy); color: var(--cream); border-radius: 18px; }
+  .ev-k { margin: 0; font-size: 12.5px; font-weight: 700; color: #f3b27a; }
+  .ev-t { margin: 0; font-size: clamp(30px, 9vw, 44px); font-weight: 900; line-height: 1.15; letter-spacing: -.01em; text-align: right; }
+  .ev-d { margin: 8px 0 0; font-size: 13.5px; line-height: 1.9; opacity: .92; max-width: 64ch; }
+  .ev-m { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 6px; font-size: 13.5px; font-weight: 600; }
+  .ev-m li { display: flex; align-items: flex-start; gap: 8px; line-height: 1.7; }
+  .ev-m svg { flex: none; margin-top: 3px; color: #f3b27a; }
+  .ev-m b { color: #f3b27a; font-weight: 700; }
+  .ev-b { margin-top: 12px; padding-top: 12px; border-top: 1px solid rgba(247, 243, 232, .22); }
+  .ev-h { margin: 0 0 6px; font-size: 12px; font-weight: 700; color: #f3b27a; }
+  .ev-h + .ev-r, .ev-g + .ev-h { margin-top: 10px; }
+  .ev-g { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; }
+  .ev-g li { display: flex; flex-direction: column; padding: 6px 12px; border: 1px solid rgba(247, 243, 232, .35); border-radius: 12px; line-height: 1.35; text-align: right; }
+  .ev-g b { font-size: 14px; font-weight: 800; }
+  .ev-g span { font-size: 11.5px; opacity: .8; }
+  .ev-r { margin: 0; font-size: 15px; font-weight: 800; letter-spacing: .04em; text-align: right; }
+  @media (min-width: 820px) { .ev { padding: 22px 26px 24px; } .ev-d { font-size: 15px; } }
   .quick { margin-top: 12px; }
   .q-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
   .quick h2 { margin: 0; font-size: 15px; font-weight: 800; color: var(--navy); white-space: nowrap; }
@@ -321,6 +339,25 @@
       </a>
     </div>
     <p class="tag" lang="en" dir="ltr">DIFFERENT DIRECTIONS · ONE IDENTITY</p>
+    <section class="ev" aria-labelledby="evTitle">
+      <p class="ev-k">رویداد در بوووم</p>
+      <h2 class="ev-t" id="evTitle" lang="en" dir="ltr">Then again</h2>
+      <p class="ev-d">سه روز با موسیقی و اشیای وینتیج در بوووم. چند برند مهمان در کنار برندهای ثابت بوووم، در یک چیدمان مشترک، از سیستم‌های صوتی تا مبلمان و اشیای وینتیج را به نمایش می‌گذارند. دعوتید که بیایید، بشنوید و از نزدیک ببینید.</p>
+      <ul class="ev-m">
+        <li><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>۲۵، ۲۶ و ۲۷ آذر <b>·</b> ساعت ۱۶ تا ۲۲</span></li>
+        <li><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>قائم‌مقام فراهانی، خیابان مشاهیر، کوچه بهرامی، پلاک ۵</span></li>
+      </ul>
+      <div class="ev-b">
+        <p class="ev-h">برندهای مهمان</p>
+        <ul class="ev-g" lang="en" dir="ltr">
+          <li><b>STUDIO 70s</b><span>Furniture &amp; Design</span></li>
+          <li><b>Stereo Honare Seda</b><span>Sound System</span></li>
+          <li><b>Cache</b><span>Catering</span></li>
+        </ul>
+        <p class="ev-h">برندهای بوووم</p>
+        <p class="ev-r" lang="en" dir="ltr">ADDED · 84 · TheMoak</p>
+      </div>
+    </section>
     <div class="stmt">
       <p>بووووم فضایی مشترک برای گردهمایی سه برند ادد (ADDED)، دِموک (The Moak) و هشتاد و چهار (Eighty Four) است؛ جایی که طراحی، مد و سبک زندگی در کنار یکدیگر قرار می‌گیرند.</p>
       <p>بووووم فراتر از یک شوروم، بستری برای تجربه‌ی ایده‌های تازه، تعامل با برندها و شکل‌گیری همکاری‌های متفاوت است. فضایی که با میزبانی رویدادها، پروژه‌های مشترک و تجربه‌های خلاقانه، تلاش می‌کند ارتباطی فراتر از محصولات و فضای فروش ایجاد کند.</p>
