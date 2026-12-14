@@ -100,7 +100,9 @@ window.CATALOG = {
         { code: "S4", title: "لوستر وینتیج ۵ شعله", price: 26, img: "img/studio70s/s04.jpg", w: 1000, h: 1000 },
         { code: "S5", title: "ساعت کوکی", sub: "برند ریتم", specs: ["ساخت ژاپن · دهه‌ی ۷۰ میلادی"], price: 60, img: "img/studio70s/s05.jpg", w: 1000, h: 1000 },
         { code: "S6", title: "چراغ رومیزی ایتالیایی", specs: ["ایتالیا · دهه‌ی ۷۰ میلادی", "استیل"], price: 32, img: "img/studio70s/s06.jpg", w: 1000, h: 1000 },
-        { code: "S7", title: "چراغ مطالعه‌ی ژاپنی", specs: ["ژاپن · دهه‌ی ۷۰ میلادی"], price: 22, img: "img/studio70s/s07.jpg", w: 1000, h: 1000 }
+        { code: "S7", title: "چراغ مطالعه‌ی ژاپنی", specs: ["ژاپن · دهه‌ی ۷۰ میلادی"], price: 22, img: "img/studio70s/s07.jpg", w: 1000, h: 1000 },
+        { code: "S8", title: "فندک وینتیج", sub: "آبی", specs: ["دهه‌ی ۶۰ میلادی"], price: 21, img: "img/studio70s/s08a.jpg", w: 800, h: 800, imgs: ["img/studio70s/s0809.jpg"] },
+        { code: "S9", title: "فندک وینتیج", sub: "سفید شفاف", specs: ["دهه‌ی ۶۰ میلادی"], price: 18, img: "img/studio70s/s09a.jpg", w: 800, h: 800, imgs: ["img/studio70s/s0809.jpg"] }
       ]
     },
     {
