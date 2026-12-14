@@ -106,7 +106,8 @@ window.CATALOG = {
         { code: "S10", title: "فندک رومیزی Braun", specs: ["آلمان · دهه‌ی ۷۰ میلادی"], price: 28, img: "img/studio70s/s10.jpg", w: 1000, h: 1000 },
         { code: "S11", title: "زیرسیگاری فرانسوی وینتیج", price: 8, img: "img/studio70s/s11.jpg", w: 1000, h: 1000 },
         { code: "S12", title: "چراغ آلمانی", sub: "سبک باهاوس", specs: ["آلمان · دهه‌ی ۶۰ میلادی"], price: 45, img: "img/studio70s/s12.jpg", w: 1000, h: 1000 },
-        { code: "S13", title: "چراغ مطالعه‌ی Kreo", specs: ["ژاپن · دهه‌ی ۷۰ میلادی"], price: 38, img: "img/studio70s/s13.jpg", w: 1000, h: 1000 }
+        { code: "S13", title: "چراغ مطالعه‌ی Kreo", specs: ["ژاپن · دهه‌ی ۷۰ میلادی"], price: 38, img: "img/studio70s/s13.jpg", w: 1000, h: 1000 },
+        { code: "S14", title: "شمعدان وینتیج ایتالیایی", price: 18, img: "img/studio70s/s14.jpg", w: 1000, h: 1000 }
       ]
     },
     {
