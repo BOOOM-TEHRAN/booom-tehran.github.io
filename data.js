@@ -249,7 +249,7 @@ window.CATALOG = {
       title: "دِموک",
       brand: "دِموک · TheMoak",
       logo: "img/brand/themoak-full.png", logoW: 699, logoH: 400,
-      note: "عینک آفتابی با لنز UV400 · قیمت‌ها قیمت اصلی سایت themoak.com",
+      note: "عینک آفتابی با لنز UV400",
       layout: "grid sq cover",
       items: [
         { code: "T1", group: "ON A MISSION", title: "230ºW", sub: "مشکی", specs: ["استات", "فرم مستطیلی"], price: 23.5, img: "img/themoak/t01.webp", w: 640, h: 960 },
