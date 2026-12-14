@@ -168,9 +168,9 @@ window.CATALOG = {
     {
       id: "themoak",
       accent: "#353DB2", tagline: "عینک آفتابی دست‌ساز",
-      nav: "دموک",
-      title: "دموک",
-      brand: "دموک · TheMoak",
+      nav: "دِموک",
+      title: "دِموک",
+      brand: "دِموک · TheMoak",
       logo: "img/brand/themoak.png", logoW: 900, logoH: 203,
       note: "عینک آفتابی با لنز UV400 · قیمت‌ها قیمت اصلی سایت themoak.com",
       layout: "grid sq cover",
@@ -323,7 +323,7 @@ window.CATALOG = {
   // برندهای بوم (بخش «برندهای بوم» پایین صفحه): [نام فارسی، نام لاتین، توضیح]
   participants: [
     ["هشتاد و چهار", "Eighty Four", "پوشاک"],
-    ["دموک", "TheMoak", "عینک"],
+    ["دِموک", "TheMoak", "عینک"],
     ["ادد", "ADDED", "کالکشن جدید آبجکت‌های استیل"],
     ["کووه", "COOH", "آبجکت‌های چوب راش و فلز"]
   ]
