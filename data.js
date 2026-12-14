@@ -108,7 +108,9 @@ window.CATALOG = {
         { code: "S12", title: "چراغ آلمانی", sub: "سبک باهاوس", specs: ["آلمان · دهه‌ی ۶۰ میلادی"], price: 45, img: "img/studio70s/s12.jpg", w: 1000, h: 1000 },
         { code: "S13", title: "چراغ مطالعه‌ی Kreo", specs: ["ژاپن · دهه‌ی ۷۰ میلادی"], price: 38, img: "img/studio70s/s13.jpg", w: 1000, h: 1000 },
         { code: "S14", title: "شمعدان وینتیج ایتالیایی", price: 18, img: "img/studio70s/s14.jpg", w: 1000, h: 1000 },
-        { code: "S15", title: "زیرسیگاری ژاپنی", sub: "ست ۳ تایی", specs: ["ژاپن · دهه‌ی ۸۰ میلادی"], price: 15, img: "img/studio70s/s15.jpg", w: 1000, h: 1000 }
+        { code: "S15", title: "زیرسیگاری ژاپنی", sub: "ست ۳ تایی", specs: ["ژاپن · دهه‌ی ۸۰ میلادی"], price: 15, img: "img/studio70s/s15.jpg", w: 1000, h: 1000 },
+        { code: "S16", title: "ساعت دیجیتال Citizen", specs: ["ژاپن · دهه‌ی ۷۰ میلادی"], price: 11, img: "img/studio70s/s16.jpg", w: 1000, h: 1000 },
+        { code: "S17", title: "چراغ هایزل", specs: ["آلمان · تولید بعد از ۲۰۰۰"], price: 55, img: "img/studio70s/s17.jpg", w: 1000, h: 1000 }
       ]
     },
     {
