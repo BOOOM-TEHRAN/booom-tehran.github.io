@@ -85,6 +85,24 @@ window.CATALOG = {
       ]
     },
     {
+      id: "studio70s",
+      accent: "#0F263E", motif: "none", tagline: "مبلمان و اشیای وینتیج",
+      nav: "استودیو 70s",
+      title: "استودیو 70s",
+      brand: "STUDIO 70s · Furniture & Design",
+      logo: "img/brand/studio70s.png", logoW: 824, logoH: 547,
+      note: "برند مهمان رویداد Then again · مبلمان و طراحی",
+      layout: "grid sq",
+      items: [
+        { code: "S1", title: "اسپات لایت ایتالیایی", specs: ["ایتالیا · دهه‌ی ۷۰ میلادی", "پلاستیک و مفتول"], price: 18, img: "img/studio70s/s01.jpg", w: 755, h: 836 },
+        { code: "S2", title: "Naska Loris", type: "چراغ مطالعه", specs: ["ساخت نروژ · دهه‌ی ۵۰ میلادی"], price: 85, img: "img/studio70s/s02.jpg", w: 1000, h: 1000 },
+        { code: "S3", title: "چراغ رومیزی ایتالیایی", specs: ["ایتالیا · دهه‌ی ۷۰ میلادی", "فلز"], price: 28, img: "img/studio70s/s03.jpg", w: 1000, h: 1000 },
+        { code: "S4", title: "لوستر وینتیج ۵ شعله", price: 26, img: "img/studio70s/s04.jpg", w: 1000, h: 1000 },
+        { code: "S5", title: "ساعت کوکی", sub: "برند ریتم", specs: ["ساخت ژاپن · دهه‌ی ۷۰ میلادی"], price: 60, img: "img/studio70s/s05.jpg", w: 1000, h: 1000 },
+        { code: "S6", title: "چراغ رومیزی ایتالیایی", specs: ["ایتالیا · دهه‌ی ۷۰ میلادی", "استیل"], price: 32, img: "img/studio70s/s06.jpg", w: 1000, h: 1000 }
+      ]
+    },
+    {
       id: "art",
       kind: "art",
       accent: "#b8322a", motif: "paint", tagline: "آثار هنرمندان ایرانی",
