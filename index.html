@@ -95,6 +95,8 @@
   .quick a span { font-size: 12.5px; font-weight: 800; color: var(--ac); display: inline-flex; align-items: center; gap: 4px; }
   .quick .mk { position: absolute; z-index: -1; top: 12px; left: 12px; height: 22px; width: auto; max-width: 42%; opacity: .9; }
   .quick .mk.tall { height: 40px; top: 10px; max-width: 30%; object-fit: contain; object-position: left top; }
+  /* keep the card title clear of a tall logo mark */
+  .quick a:has(.mk.tall) b { padding-left: 32%; }
   .sec-head .logo.tall { height: 72px; }
   .quick .frame { width: 40px; height: 30px; border: 2px solid var(--ac); opacity: .35; box-shadow: inset 0 0 0 5px var(--paper), inset 0 0 0 6.5px var(--ac); }
   .m-paint::before { background: radial-gradient(ellipse at 15% 85%, var(--ac), transparent 60%); }
