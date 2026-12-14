@@ -102,7 +102,9 @@ window.CATALOG = {
         { code: "S6", title: "چراغ رومیزی ایتالیایی", specs: ["ایتالیا · دهه‌ی ۷۰ میلادی", "استیل"], price: 32, img: "img/studio70s/s06.jpg", w: 1000, h: 1000 },
         { code: "S7", title: "چراغ مطالعه‌ی ژاپنی", specs: ["ژاپن · دهه‌ی ۷۰ میلادی"], price: 22, img: "img/studio70s/s07.jpg", w: 1000, h: 1000 },
         { code: "S8", title: "فندک وینتیج", sub: "آبی", specs: ["دهه‌ی ۶۰ میلادی"], price: 21, img: "img/studio70s/s08a.jpg", w: 800, h: 800, imgs: ["img/studio70s/s0809.jpg"] },
-        { code: "S9", title: "فندک وینتیج", sub: "سفید شفاف", specs: ["دهه‌ی ۶۰ میلادی"], price: 18, img: "img/studio70s/s09a.jpg", w: 800, h: 800, imgs: ["img/studio70s/s0809.jpg"] }
+        { code: "S9", title: "فندک وینتیج", sub: "سفید شفاف", specs: ["دهه‌ی ۶۰ میلادی"], price: 18, img: "img/studio70s/s09a.jpg", w: 800, h: 800, imgs: ["img/studio70s/s0809.jpg"] },
+        { code: "S10", title: "فندک رومیزی Braun", specs: ["آلمان · دهه‌ی ۷۰ میلادی"], price: 28, img: "img/studio70s/s10.jpg", w: 1000, h: 1000 },
+        { code: "S11", title: "زیرسیگاری فرانسوی وینتیج", price: 8, img: "img/studio70s/s11.jpg", w: 1000, h: 1000 }
       ]
     },
     {
@@ -240,7 +242,7 @@ window.CATALOG = {
       nav: "دِموک",
       title: "دِموک",
       brand: "دِموک · TheMoak",
-      logo: "img/brand/themoak.png", logoW: 900, logoH: 203,
+      logo: "img/brand/themoak-full.png", logoW: 699, logoH: 400,
       note: "عینک آفتابی با لنز UV400 · قیمت‌ها قیمت اصلی سایت themoak.com",
       layout: "grid sq cover",
       items: [
