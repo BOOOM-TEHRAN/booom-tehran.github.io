@@ -122,7 +122,7 @@ window.CATALOG = {
         { code: "S18", title: "شات‌خوری آلمانی", specs: ["آلمان · دهه‌ی ۵۰ میلادی"], price: 16, img: "img/studio70s/s18.jpg", w: 1000, h: 1000 },
         { code: "S19", title: "ست ظروف Homemaker", sub: "۶ پیش‌دستی، ۶ کاسه، ۶ بشقاب", specs: ["انگلیس · دهه‌ی ۶۰ میلادی"], price: 65, img: "img/studio70s/s19.jpg", w: 1000, h: 1000 },
         { code: "S20", title: "ساعت AEG", specs: ["ساخت آلمان · دهه‌ی ۷۰ میلادی", "بدنه‌ی آلومینیومی"], price: 31, img: "img/studio70s/s20.jpg", w: 1000, h: 1000 },
-        { code: "S21", title: "زیرسیگاری وینتیج", price: 8, img: "img/studio70s/s21.jpg", w: 1000, h: 1000 },
+        { code: "S21", title: "زیرسیگاری وینتیج", sub: "همراه با ۴ شات", price: 8, img: "img/studio70s/s21.jpg", w: 1000, h: 1000 },
         { code: "S22", title: "زیرسیگاری کریستال بزرگ", price: 9.5, img: "img/studio70s/s22.jpg", w: 1000, h: 1000 }
       ]
     },
