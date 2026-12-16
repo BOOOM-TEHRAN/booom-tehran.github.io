@@ -118,12 +118,19 @@ window.CATALOG = {
         { code: "S14", title: "شمعدان وینتیج ایتالیایی", price: 18, img: "img/studio70s/s14.jpg", w: 1000, h: 1000 },
         { code: "S15", title: "زیرسیگاری ژاپنی", sub: "ست ۳ تایی", specs: ["ژاپن · دهه‌ی ۸۰ میلادی"], price: 15, img: "img/studio70s/s15.jpg", w: 1000, h: 1000 },
         { code: "S16", title: "ساعت دیجیتال Citizen", specs: ["ژاپن · دهه‌ی ۷۰ میلادی"], price: 11, img: "img/studio70s/s16.jpg", w: 1000, h: 1000 },
-        { code: "S17", title: "چراغ هایزل", specs: ["آلمان · تولید بعد از ۲۰۰۰"], price: 55, img: "img/studio70s/s17.jpg", w: 1000, h: 1000 },
+        { code: "S17", title: "چراغ پایه‌دار Hensel", specs: ["آلمان · تولید دهه‌ی ۹۰ میلادی"], price: 60, img: "img/studio70s/s17.jpg", w: 1000, h: 1000 },
         { code: "S18", title: "شات‌خوری آلمانی", specs: ["آلمان · دهه‌ی ۵۰ میلادی"], price: 16, img: "img/studio70s/s18.jpg", w: 1000, h: 1000 },
         { code: "S19", title: "ست ظروف Homemaker", sub: "۶ پیش‌دستی، ۶ کاسه، ۶ بشقاب", specs: ["انگلیس · دهه‌ی ۶۰ میلادی"], price: 65, img: "img/studio70s/s19.jpg", w: 1000, h: 1000 },
         { code: "S20", title: "ساعت AEG", specs: ["ساخت آلمان · دهه‌ی ۷۰ میلادی", "بدنه‌ی آلومینیومی"], price: 31, img: "img/studio70s/s20.jpg", w: 1000, h: 1000 },
         { code: "S21", title: "زیرسیگاری وینتیج", sub: "همراه با ۴ شات", price: 8, img: "img/studio70s/s21.jpg", w: 1000, h: 1000 },
-        { code: "S22", title: "زیرسیگاری کریستال بزرگ", sub: "قیمت برای یک عدد", price: 9.5, img: "img/studio70s/s22.jpg", w: 1000, h: 1000 }
+        { code: "S22", title: "زیرسیگاری کریستال بزرگ", sub: "قیمت برای یک عدد", price: 9.5, img: "img/studio70s/s22.jpg", w: 1000, h: 1000 },
+        { code: "S23", title: "میز جلومبلی Space Age", specs: ["دهه‌ی ۹۰ میلادی"], price: 60, img: "img/studio70s/s23.jpg", w: 1000, h: 1000 },
+        { code: "S24", title: "میز Mario Bellini", designer: "Mario Bellini", specs: ["ایتالیا · دهه‌ی ۷۰ میلادی"], price: 48, img: "img/studio70s/s24.jpg", w: 1000, h: 1000 },
+        { code: "S25", title: "صندلی", sub: "زرد", price: 16, img: "img/studio70s/s25.jpg", w: 1000, h: 1000 },
+        { code: "S26", title: "چهارپایه", sub: "قهوه‌ای", specs: ["رویه تعویض شده، پایه‌ها قدیمی"], price: 22, img: "img/studio70s/s26.jpg", w: 1000, h: 1000 },
+        { code: "S27", title: "میز چرخ‌دار", sub: "دو طبقه", specs: ["ساخت ایران · دوره‌ی پهلوی"], price: 24, img: "img/studio70s/s27.jpg", w: 1000, h: 1000 },
+        { code: "S28", title: "صندلی", sub: "زیتونی", price: 28, img: "img/studio70s/s28.jpg", w: 1000, h: 1000 },
+        { code: "S29", title: "صندلی راحتی", sub: "خردلی", price: 48, img: "img/studio70s/s29.jpg", w: 1000, h: 1000 }
       ]
     },
     {
