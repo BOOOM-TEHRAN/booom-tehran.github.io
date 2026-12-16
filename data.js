@@ -132,7 +132,12 @@ window.CATALOG = {
         { code: "S28", title: "صندلی", sub: "زیتونی", price: 28, img: "img/studio70s/s28.jpg", w: 1000, h: 1000 },
         { code: "S29", title: "صندلی راحتی", sub: "خردلی", price: 48, img: "img/studio70s/s29.jpg", w: 1000, h: 1000 },
         { code: "S30", title: "صندلی", sub: "مشکی", specs: ["برگرفته از طراحی صندلی‌های Anton Lorenz"], price: 14, img: "img/studio70s/s30.jpg", w: 1000, h: 1000 },
-        { code: "S31", title: "چهارپایه‌ی بار", sub: "زرد شفاف", specs: ["تولید اروپا · دهه‌ی ۸۰ میلادی"], price: 32, img: "img/studio70s/s31.jpg", w: 1000, h: 1000 }
+        { code: "S31", title: "چهارپایه‌ی بار", sub: "زرد شفاف", specs: ["تولید اروپا · دهه‌ی ۸۰ میلادی"], price: 32, img: "img/studio70s/s31.jpg", w: 1000, h: 1000 },
+        { code: "S32", title: "چوب‌پنبه‌کش", price: 8, img: "img/studio70s/s32.jpg", w: 1000, h: 1000 },
+        { code: "S33", title: "دربازکن", sub: "همراه با جعبه", price: 8, img: "img/studio70s/s33.jpg", w: 1000, h: 1000 },
+        { code: "S34", title: "ساعت روسی", sub: "قرمز", specs: ["ساخت شوروی · دهه‌ی ۷۰ میلادی"], price: 10, img: "img/studio70s/s34.jpg", w: 1000, h: 1000 },
+        { code: "S35", title: "ساعت رومیزی", sub: "مشکی", specs: ["ساخت چین"], price: 5, img: "img/studio70s/s35.jpg", w: 1000, h: 1000 },
+        { code: "S36", title: "صندلی", sub: "کرم", price: 35, img: "img/studio70s/s36.jpg", w: 1000, h: 1000 }
       ]
     },
     {
