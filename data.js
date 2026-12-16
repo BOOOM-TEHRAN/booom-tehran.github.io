@@ -130,7 +130,9 @@ window.CATALOG = {
         { code: "S26", title: "چهارپایه", sub: "قهوه‌ای", specs: ["رویه تعویض شده، پایه‌ها قدیمی"], price: 22, img: "img/studio70s/s26.jpg", w: 1000, h: 1000 },
         { code: "S27", title: "میز چرخ‌دار", sub: "دو طبقه", specs: ["ساخت ایران · دوره‌ی پهلوی"], price: 24, img: "img/studio70s/s27.jpg", w: 1000, h: 1000 },
         { code: "S28", title: "صندلی", sub: "زیتونی", price: 28, img: "img/studio70s/s28.jpg", w: 1000, h: 1000 },
-        { code: "S29", title: "صندلی راحتی", sub: "خردلی", price: 48, img: "img/studio70s/s29.jpg", w: 1000, h: 1000 }
+        { code: "S29", title: "صندلی راحتی", sub: "خردلی", price: 48, img: "img/studio70s/s29.jpg", w: 1000, h: 1000 },
+        { code: "S30", title: "صندلی", sub: "مشکی", specs: ["برگرفته از طراحی صندلی‌های Anton Lorenz"], price: 14, img: "img/studio70s/s30.jpg", w: 1000, h: 1000 },
+        { code: "S31", title: "چهارپایه‌ی بار", sub: "زرد شفاف", specs: ["تولید اروپا · دهه‌ی ۸۰ میلادی"], price: 32, img: "img/studio70s/s31.jpg", w: 1000, h: 1000 }
       ]
     },
     {
