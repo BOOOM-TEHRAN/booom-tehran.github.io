@@ -12,9 +12,11 @@
   };
   // prices are stored in million toman; whole millions show as «۲۱۰ میلیون تومان»,
   // anything with a fraction (e.g. 3.8) shows in full: «۳٬۸۰۰٬۰۰۰ تومان»
+  // one format everywhere: «۱۱۰ میلیون تومان», «۲۳٫۵ میلیون تومان»; under a million in full: «۶۹۰٬۰۰۰ تومان»
   var money = function (m) {
-    return Math.abs(m - Math.round(m)) < 1e-9
-      ? [fa(Math.round(m)), "میلیون تومان"]
+    m = Math.round(m * 1e6) / 1e6;
+    return m >= 1 && Math.abs(m * 100 - Math.round(m * 100)) < 1e-6
+      ? [m.toLocaleString("fa-IR", { maximumFractionDigits: 2 }), "میلیون تومان"]
       : [fa(Math.round(m * 1e6)), "تومان"];
   };
   var isLatin = function (s) { return /^[\x00-\x7FÀ-ſ\s]+$/.test(s); };
@@ -118,10 +120,19 @@
       "<span>" + (n ? fa(n) + " " + esc(s.unit || "قطعه") + " " + ARROW : "به‌زودی") + "</span>" + mark + "</a></li>";
   }).join("");
 
-  function card(it) {
+  // colour names used as variant labels → a swatch (override per item with `color: "#hex"` in data.js)
+  var SWATCH = { "مشکی": "#1d1d1f", "هاوانا": "#6b3f1d", "زرد": "#e3ba3c", "سبز": "#4f7a4a", "عسلی": "#c98a30", "آبی": "#3f6ea8", "شفاف": "#eef1f2", "قهوه‌ای": "#5a3a25", "دودی": "#6f7378", "زیتونی": "#6c6b3b", "نقره‌ای": "#c2c6ca", "سافاری": "#b89c6d", "سفید": "#ffffff", "خاکستری": "#9a9da1", "قرمز": "#b8322a", "نارنجی": "#d9711f", "کرم": "#ece3cf" };
+  // `vars`: the other colours of the same model, shown as swatches on one card
+  function card(it, vars) {
     var f = facts(it), sub = subOf(it), label = it.title + (sub ? "، " + sub : "");
+    var avail = vars && vars.some(function (v) { return !v.sold; });
+    var dots = vars ? '<div class="vars" role="group" aria-label="رنگ‌ها">' + vars.map(function (v) {
+      var c = v.color || SWATCH[v.sub];
+      return '<button type="button" class="var' + (v.sold ? " out" : "") + '" data-var="' + esc(v.code) + '" aria-pressed="' + (v === it) + '" aria-label="' + esc(v.sub + (v.sold ? "، فروخته شد" : "")) + '" title="' + esc(v.sub) + '"><i' + (c ? ' style="background:' + esc(c) + '"' : "") + "></i></button>";
+    }).join("") + "</div>" : "";
     return (
-      '<article class="card' + (it.sold ? " is-sold" : "") + '" data-code="' + esc(it.code) + '">' +
+      '<article class="card' + (it.sold ? " is-sold" : "") + (avail ? " has-avail" : "") + '" data-code="' + esc(it.code) + '"' +
+        (vars ? ' data-codes="' + esc(vars.map(function (v) { return v.code; }).join(" ")) + '"' : "") + ">" +
         '<button class="ph" type="button" data-open="' + esc(it.code) + '" aria-label="جزئیات ' + esc(it.code + " " + label) + '">' +
           '<img src="' + esc(it.img) + '" alt="' + esc(label) + '" width="' + it.w + '" height="' + it.h + '" loading="lazy" decoding="async">' +
           '<span class="tagd" aria-hidden="true">جزئیات</span>' +
@@ -130,11 +141,10 @@
           '<span class="code">' + esc(it.code) + "</span>" +
           '<h3><a href="#item-' + esc(it.code) + '" data-open="' + esc(it.code) + '"' + ltr(it.title) + ">" + esc(it.title) + "</a></h3>" +
           (sub ? '<p class="sub"' + ltr(sub) + ">" + esc(sub) + "</p>" : "") +
+          dots +
           (f.length ? '<p class="specs">' + f.map(esc).join(" · ") + "</p>" : "") +
           '<div class="buy">' + priceHTML(it, "price") +
-            '<button class="add" type="button" data-add="' + esc(it.code) + '" aria-pressed="false"' + (it.sold ? " disabled" : "") + ">" +
-              (it.sold ? "فروخته شد" : "+ لیست من") +
-            "</button>" +
+            (it.sold ? "" : '<button class="add" type="button" data-add="' + esc(it.code) + '" data-on="✓" data-off="+" aria-pressed="false" aria-label="لیست من: ' + esc(it.code + " " + label) + '">+</button>') +
           "</div>" +
         "</div>" +
       "</article>"
@@ -142,14 +152,31 @@
   }
 
   // cards in order; a heading goes in wherever the item's `group` changes
+  // in sections marked `variants: true`, neighbours with the same title and group are colours of one model
+  function variantsOf(it) {
+    if (!it.sec.variants || !it.sub) return null;
+    var all = it.sec.items, a = it.pos, b = it.pos;
+    var same = function (x) { return x && x.sub && x.title === it.title && x.group === it.group; };
+    while (same(all[a - 1])) a--;
+    while (same(all[b + 1])) b++;
+    return b > a ? all.slice(a, b + 1) : null;
+  }
+  function grpHead(items, g, unit) {
+    var c = items.filter(function (x) { return x.group === g; }).length;
+    return '<div class="grp-h"><h3>' + rich(g) + "</h3><span>" + fa(c) + " " + esc(unit) + "</span></div>";
+  }
   function cards(items, unit) {
     var out = "", g = null;
     items.forEach(function (it) {
-      if (it.group && it.group !== g) {
-        g = it.group;
-        var c = items.filter(function (x) { return x.group === g; }).length;
-        out += '<div class="grp-h"><h3>' + rich(g) + "</h3><span>" + fa(c) + " " + esc(unit) + "</span></div>";
+      var vs = variantsOf(it);
+      if (vs) {
+        var pick = vs.filter(function (v) { return !v.sold; })[0] || vs[0];
+        if (it !== vs[0]) return;      // the model's card is drawn once, at its first colour
+        if (it.group && it.group !== g) { g = it.group; out += grpHead(items, g, unit); }
+        out += card(pick, vs);
+        return;
       }
+      if (it.group && it.group !== g) { g = it.group; out += grpHead(items, g, unit); }
       out += card(it);
     });
     return out;
@@ -164,7 +191,8 @@
       '<div class="sec-head">' +
         (s.logo ? '<img class="logo' + tall(s) + '" src="' + esc(s.logo) + '"' + dims(s) + ' alt="' + esc(s.brand) + '" loading="lazy">' : "") +
         "<h2" + ltr(s.title) + ">" + esc(s.title) + "</h2>" +
-        '<p class="brand">' + rich(s.brand) + (s.note ? " · " + rich(s.note) : "") + "</p>" +
+        '<p class="brand">' + rich(s.brand) + "</p>" +
+        (s.note ? '<p class="note">' + rich(s.note) + "</p>" : "") +
         (n ? '<p class="meta">' + fa(n) + " " + esc(s.unit || "قطعه") + "</p>" : "") +
         (s.kind === "art" ? '<a class="campill" href="ar.html">' + CAM + "<span>شناسایی با دوربین</span></a>" : "") +
         (soldIn(s) ? '<button class="soldpill" type="button" data-hidesold aria-pressed="false"></button>' : "") +
@@ -335,7 +363,7 @@
     document.documentElement.classList.remove("lock");
     document.title = baseTitle;
     // back on the page, keep the card of the last item in view and focused
-    var c = cur && document.querySelector('.card[data-code="' + cur.code + '"]');
+    var c = cur && (document.querySelector('.card[data-code="' + cur.code + '"]') || document.querySelector('.card[data-codes~="' + cur.code + '"]'));
     if (c) {
       var r = c.getBoundingClientRect();
       if (r.top < 60 || r.bottom > innerHeight) c.scrollIntoView({ block: "center" });
@@ -623,7 +651,7 @@
     // a group heading with nothing left under it goes too
     document.querySelectorAll(".grp-h").forEach(function (h) {
       var any = false;
-      for (var el = h.nextElementSibling; el && !el.classList.contains("grp-h"); el = el.nextElementSibling) if (!el.classList.contains("is-sold")) { any = true; break; }
+      for (var el = h.nextElementSibling; el && !el.classList.contains("grp-h"); el = el.nextElementSibling) if (!el.classList.contains("is-sold") || el.classList.contains("has-avail")) { any = true; break; }
       h.classList.toggle("empty", !any);
     });
   }
@@ -669,8 +697,17 @@
 
   // ── clicks ──────────────────────────────────────
   document.addEventListener("click", function (e) {
-    var t = e.target.closest ? e.target.closest("[data-add],[data-rm],[data-open],[data-close],[data-search],[data-hidesold]") : null;
+    var t = e.target.closest ? e.target.closest("[data-add],[data-rm],[data-open],[data-close],[data-search],[data-hidesold],[data-var]") : null;
     if (!t) return;
+    if (t.hasAttribute("data-var")) {
+      var v = byCode[t.getAttribute("data-var")], art = t.closest(".card"), vs = v && variantsOf(v);
+      if (!vs || !art || art.getAttribute("data-code") === v.code) return;
+      art.insertAdjacentHTML("afterend", card(v, vs));
+      var fresh = art.nextElementSibling; art.remove();
+      refresh();
+      var sel = fresh.querySelector('[data-var="' + v.code + '"]'); if (sel) sel.focus({ preventScroll: true });
+      return;
+    }
     if (t.hasAttribute("data-hidesold")) {
       var sec = t.closest(".sec"), top0 = sec.getBoundingClientRect().top;
       hideSold = !hideSold;

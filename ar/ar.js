@@ -3,9 +3,9 @@
 const C = window.CATALOG;
 const $ = (id) => document.getElementById(id);
 const fa = (n) => Number(n).toLocaleString("fa-IR");
-const money = (m) => Math.abs(m - Math.round(m)) < 1e-9
-  ? [fa(Math.round(m)), "میلیون تومان"]
-  : [fa(Math.round(m * 1e6)), "تومان"];
+const money = (m) => (m = Math.round(m * 1e6) / 1e6, m >= 1 && Math.abs(m * 100 - Math.round(m * 100)) < 1e-6
+  ? [m.toLocaleString("fa-IR", { maximumFractionDigits: 2 }), "میلیون تومان"]
+  : [fa(Math.round(m * 1e6)), "تومان"]);
 const KEY = "steelpop-list-v1"; // same list as the catalog page
 const PREF = "booom-ar-canvas";
 const here = (p) => new URL(p, import.meta.url).href;
