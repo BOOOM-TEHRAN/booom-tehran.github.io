@@ -157,6 +157,7 @@
 
   var CAM = icon("M4 8.5A1.5 1.5 0 0 1 5.5 7h2.2l1.4-2h5.8l1.4 2h2.2A1.5 1.5 0 0 1 20 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5zM15.4 12.8a3.4 3.4 0 1 1-6.8 0 3.4 3.4 0 0 1 6.8 0z", 18);
 
+  var soldIn = function (s) { return s.items.filter(function (it) { return it.sold; }).length; };
   $("sections").insertAdjacentHTML("beforeend", C.sections.map(function (s) {
     var n = s.items.length;
     var head =
@@ -166,6 +167,7 @@
         '<p class="brand">' + rich(s.brand) + (s.note ? " · " + rich(s.note) : "") + "</p>" +
         (n ? '<p class="meta">' + fa(n) + " " + esc(s.unit || "قطعه") + "</p>" : "") +
         (s.kind === "art" ? '<a class="campill" href="ar.html">' + CAM + "<span>شناسایی با دوربین</span></a>" : "") +
+        (soldIn(s) ? '<button class="soldpill" type="button" data-hidesold aria-pressed="false"></button>' : "") +
       "</div>";
     var body = n
       ? '<div class="items ' + (s.layout || "grid") + '">' + cards(s.items, s.unit || "قطعه") + "</div>"
@@ -230,7 +232,9 @@
     var bar = $("listbar");
     bar.hidden = list.length === 0;
     document.body.classList.toggle("has-list", list.length > 0);
-    $("listN").textContent = fa(list.length);
+    var nEl = $("listN"), nTxt = fa(list.length);
+    if (nEl.textContent !== nTxt && list.length) { nEl.classList.remove("bump"); void nEl.offsetWidth; nEl.classList.add("bump"); }
+    nEl.textContent = nTxt;
     $("listT").textContent = "جمع " + totalText(sumOf(list));
   }
 
@@ -318,6 +322,7 @@
   function showDetail(code) {
     var it = byCode[code];
     if (!it) return;
+    [it.pos - 1, it.pos + 1].forEach(function (i) { var n = it.sec.items[i]; if (n) new Image().src = n.img; }); // prev/next feel instant
     if (!dlg.open) lastFocus = document.activeElement;
     cur = it;
     renderDetail(it);
@@ -605,15 +610,61 @@
   topBtn.addEventListener("click", function () { window.scrollTo({ top: 0 }); });
   onScroll();
 
+  // ── hide sold items (remembered on this phone) ──
+  var HS = "booom-hide-sold", hideSold = false;
+  try { hideSold = localStorage.getItem(HS) === "1"; } catch (e) {}
+  function applySold() {
+    document.body.classList.toggle("hide-sold", hideSold);
+    document.querySelectorAll("[data-hidesold]").forEach(function (b) {
+      var n = soldIn(byId[b.closest(".sec").id]);
+      b.setAttribute("aria-pressed", hideSold ? "true" : "false");
+      b.textContent = (hideSold ? "نمایش " : "پنهان کردن ") + fa(n) + " فروخته‌شده";
+    });
+    // a group heading with nothing left under it goes too
+    document.querySelectorAll(".grp-h").forEach(function (h) {
+      var any = false;
+      for (var el = h.nextElementSibling; el && !el.classList.contains("grp-h"); el = el.nextElementSibling) if (!el.classList.contains("is-sold")) { any = true; break; }
+      h.classList.toggle("empty", !any);
+    });
+  }
+  var byId = {}; C.sections.forEach(function (s) { byId[s.id] = s; });
+  applySold();
+
+  // ── share a product link ────────────────────────
+  $("dShare").addEventListener("click", function () {
+    if (!cur) return;
+    var url = location.origin + location.pathname + "#item-" + encodeURIComponent(cur.code);
+    var title = cur.code + " · " + cur.title;
+    if (navigator.share) { navigator.share({ title: title, url: url }).catch(function () {}); return; }
+    var done = function () { toast("لینک کپی شد"); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, function () { window.prompt("لینک این کالا:", url); });
+    else window.prompt("لینک این کالا:", url);
+  });
+
+  // ── images fade in as they arrive ───────────────
+  document.addEventListener("load", function (e) {
+    var t = e.target;
+    if (t && t.tagName === "IMG" && t.closest && t.closest(".ph,.d-img,.s-row")) t.classList.add("in");
+  }, true);
+
   // ── clicks ──────────────────────────────────────
   document.addEventListener("click", function (e) {
-    var t = e.target.closest ? e.target.closest("[data-add],[data-rm],[data-open],[data-close],[data-search]") : null;
+    var t = e.target.closest ? e.target.closest("[data-add],[data-rm],[data-open],[data-close],[data-search],[data-hidesold]") : null;
     if (!t) return;
+    if (t.hasAttribute("data-hidesold")) {
+      var sec = t.closest(".sec"), top0 = sec.getBoundingClientRect().top;
+      hideSold = !hideSold;
+      try { localStorage.setItem(HS, hideSold ? "1" : "0"); } catch (err) {}
+      applySold();
+      window.scrollBy({ top: sec.getBoundingClientRect().top - top0, behavior: "instant" }); // keep this section where it was
+      toast(hideSold ? "فروخته‌شده‌ها پنهان شدند" : "همه‌ی کالاها نمایش داده می‌شوند");
+      return;
+    }
     if (t.hasAttribute("data-search")) return openSearch();
     if (t.hasAttribute("data-add")) {
       var c = t.getAttribute("data-add"), i = list.indexOf(c);
       if (i > -1) { list.splice(i, 1); toast("از لیست برداشته شد"); }
-      else { list.push(c); toast(byCode[c].code + " به لیست اضافه شد"); }
+      else { list.push(c); toast(byCode[c].code + " به لیست اضافه شد"); t.classList.remove("pop"); void t.offsetWidth; t.classList.add("pop"); if (navigator.vibrate) navigator.vibrate(12); }
       save(); refresh();
     } else if (t.hasAttribute("data-rm")) {
       var j = list.indexOf(t.getAttribute("data-rm"));
