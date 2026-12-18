@@ -315,6 +315,70 @@
   .toast { position: fixed; z-index: 40; inset: auto auto calc(96px + env(safe-area-inset-bottom, 0px)) 50%; margin: 0; border: 0; transform: translateX(-50%); background: var(--ink); color: #fff; padding: 8px 16px; border-radius: 999px; font-size: 13.5px; opacity: 0; transition: opacity .2s; pointer-events: none; }
   .toast.on { opacity: 1; }
 
+  /* ── Quieter pass: same colours and type, less ornament ── */
+  /* hairlines instead of heavy outlines */
+  .s-open, .tabs a, .campill, .soldpill, .add, .btn, .ibtn, .totop, .s-field, .s-chips button, .d-thumbs button { border-width: 1px; }
+  /* hero */
+  .cam { box-shadow: none; min-height: 60px; }
+  .rings i { opacity: .22; }
+  .ev { border-radius: 14px; }
+  /* brand cards: one thin accent edge, no texture behind */
+  .quick li > a { border: 1px solid var(--line); border-inline-start: 3px solid var(--ac); border-radius: 12px; padding: 12px 14px; min-height: 88px; }
+  .quick li > a::before, .quick .frame { display: none; }
+  .quick a b { font-size: 17px; font-weight: 800; }
+  .quick a em { font-size: 12.5px; color: var(--mute); }
+  .quick a span { font-weight: 700; font-size: 12px; }
+  .quick .mk { opacity: .8; }
+  .quick .mk.tall { height: 34px; top: 12px; max-width: 26%; }
+  .quick a:has(.mk.tall) b, .quick a:has(.mk.tall) em { padding-left: 30%; }
+  /* sections: more air, calmer headings */
+  .sec { padding-block: 56px 16px; }
+  .sec-head { margin-bottom: 28px; padding-inline-start: 14px; border-inline-start-width: 3px; }
+  .sec-head .logo { height: 38px; margin-bottom: 14px; }
+  .sec-head .logo.tall { height: 60px; }
+  .sec-head h2 { font-size: clamp(28px, 8vw, 40px); font-weight: 800; line-height: 1.2; }
+  .sec-head .brand { margin-top: 6px; font-size: 14px; font-weight: 500; color: var(--ink); line-height: 1.8; }
+  .sec-head .meta { margin-top: 4px; font-size: 12.5px; }
+  .sec-head .campill, .soldpill { min-height: 44px; font-size: 13px; font-weight: 700; background: transparent; }
+  .grp-h { margin-top: 24px; padding-top: 22px; border-top-width: 1px; }
+  .grp-h h3 { font-size: 19px; font-weight: 800; }
+  .grp-h span { font-size: 12.5px; }
+  /* cards: the photo leads; text steps back */
+  .items { gap: 36px 16px; }
+  .ph .tagd { display: none; }
+  .grid .ph { --pad: 12px; }
+  .body { padding-top: 10px; gap: 1px; }
+  .code { font-size: 11px; font-weight: 700; opacity: .9; }
+  .card h3 { font-size: 16px; font-weight: 700; }
+  .grid .card h3 { font-size: 14.5px; }
+  .specs { font-size: 12.5px; line-height: 1.7; }
+  .price strong { font-size: 22px; font-weight: 800; }
+  .grid .price strong { font-size: 18px; }
+  .price span { font-size: 11.5px; }
+  .add { font-size: 13px; font-weight: 600; border-color: color-mix(in srgb, var(--navy) 35%, transparent); }
+  .add[aria-pressed="true"] { border-color: var(--navy); }
+  .card.is-sold .ph::after, .d-sold { background: var(--paper); color: var(--sold); border: 1px solid color-mix(in srgb, var(--sold) 40%, transparent); font-weight: 700; font-size: 11.5px; }
+  /* floating pieces: lighter shadows */
+  .listbar { border-radius: 14px; box-shadow: 0 6px 20px rgba(14, 36, 66, .14); }
+  .totop { width: 44px; height: 44px; box-shadow: 0 2px 10px rgba(14, 36, 66, .08); border-color: var(--line); background: var(--paper); }
+  /* product page: plain rows instead of a boxed table */
+  .d-media { border-bottom-width: 1px; border-bottom-color: var(--line); }
+  .d-info { padding-top: 20px; }
+  .d-info h2 { font-size: 24px; font-weight: 800; }
+  .d-meta .code { color: var(--ac); }
+  .d-rows { margin-top: 20px; padding: 0; background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; }
+  .d-rows div { padding: 12px 0; }
+  .d-rows div:last-child { border-bottom: 1px solid var(--line); }
+  .d-rows dt { font-size: 13px; }
+  .d-rows dd { font-weight: 600; font-size: 14.5px; }
+  .ibtn { border-color: var(--line); }
+  .zoom-btn { min-height: 40px; background: var(--paper); color: var(--navy); border: 1px solid var(--line); font-weight: 700; font-size: 13px; }
+  .d-buy { box-shadow: none; }
+  @media (min-width: 900px) { .d-media { border-inline-end: 1px solid var(--line); } }
+  /* cards ease in as they scroll into view (set up by app.js; skipped when motion is reduced) */
+  .card.rv { opacity: 0; transform: translateY(12px); }
+  .card.rv.in { opacity: 1; transform: none; transition: opacity .6s cubic-bezier(.16, 1, .3, 1), transform .6s cubic-bezier(.16, 1, .3, 1); transition-delay: calc(var(--i, 0) * 70ms); }
+
   /* ── Feel: press feedback, soft entrances ── */
   a, button { -webkit-tap-highlight-color: transparent; }
   .btn, .add, .ibtn, .s-tab, .s-open, .tabs a, .quick li > a, .cam, .listbar, .campill, .soldpill, .zoom-btn, .s-row, .s-chips button, .ig { transition: transform .12s ease, background-color .15s ease, color .15s ease, border-color .15s ease, opacity .15s ease; }
