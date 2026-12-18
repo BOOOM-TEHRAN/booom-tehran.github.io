@@ -641,6 +641,26 @@
     else window.prompt("لینک این کالا:", url);
   });
 
+  // ── cards ease in on scroll ─────────────────────
+  if ("IntersectionObserver" in window && !(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches)) {
+    var rio = new IntersectionObserver(function (entries) {
+      var k = 0;
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        e.target.style.setProperty("--i", Math.min(k++, 3));
+        e.target.classList.add("in");
+        rio.unobserve(e.target);
+      });
+    }, { rootMargin: "0px 0px -6% 0px" });
+    var vh = window.innerHeight;
+    document.querySelectorAll(".card").forEach(function (c) {
+      if (c.getBoundingClientRect().top < vh) return; // already on screen: leave as is
+      c.classList.add("rv"); rio.observe(c);
+    });
+    // never leave a card invisible if something scrolls past the observer (deep links, find-in-page)
+    window.addEventListener("pagehide", function () { rio.disconnect(); });
+  }
+
   // ── images fade in as they arrive ───────────────
   document.addEventListener("load", function (e) {
     var t = e.target;
