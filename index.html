@@ -379,6 +379,20 @@
   .card.rv { opacity: 0; transform: translateY(12px); }
   .card.rv.in { opacity: 1; transform: none; transition: opacity .6s cubic-bezier(.16, 1, .3, 1), transform .6s cubic-bezier(.16, 1, .3, 1); transition-delay: calc(var(--i, 0) * 70ms); }
 
+  /* ── Compact cards: round add button beside the price; colour swatches for variants ── */
+  .sec-head .note { margin: 2px 0 0; font-size: 13px; color: var(--mute); line-height: 1.8; }
+  .buy, .grid .buy { flex-wrap: nowrap; align-items: center; padding-top: 4px; min-height: 44px; }
+  .price { flex-wrap: wrap; column-gap: 5px; row-gap: 0; min-width: 0; }
+  .card .add, .grid .card .add { flex: none; width: 44px; height: 44px; min-height: 44px; padding: 0; border-radius: 50%; font-size: 22px; font-weight: 500; line-height: 1; display: grid; place-items: center; }
+  .card .add[aria-pressed="true"] { font-size: 18px; font-weight: 800; }
+  .vars { display: flex; flex-wrap: wrap; gap: 2px; margin: 4px -7px 0; }
+  .var { appearance: none; width: 36px; height: 36px; padding: 0; border: 0; background: transparent; display: grid; place-items: center; cursor: pointer; border-radius: 50%; }
+  .var i { width: 20px; height: 20px; border-radius: 50%; background: var(--line); box-shadow: inset 0 0 0 1px rgba(14, 36, 66, .22); transition: transform .15s ease; }
+  .var[aria-pressed="true"] i { box-shadow: inset 0 0 0 1px rgba(14, 36, 66, .22), 0 0 0 2px var(--cream), 0 0 0 3.5px var(--navy); }
+  .var:active i { transform: scale(.88); }
+  .var.out i { opacity: .45; background-image: linear-gradient(135deg, transparent 46%, var(--sold) 46% 54%, transparent 54%); }
+  body.hide-sold .card.is-sold.has-avail { display: flex; }
+
   /* ── Feel: press feedback, soft entrances ── */
   a, button { -webkit-tap-highlight-color: transparent; }
   .btn, .add, .ibtn, .s-tab, .s-open, .tabs a, .quick li > a, .cam, .listbar, .campill, .soldpill, .zoom-btn, .s-row, .s-chips button, .ig { transition: transform .12s ease, background-color .15s ease, color .15s ease, border-color .15s ease, opacity .15s ease; }
