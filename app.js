@@ -689,6 +689,14 @@
     window.addEventListener("pagehide", function () { rio.disconnect(); });
   }
 
+  // ── a logo that fails to load (flaky connection) is tried once more, then hidden: never a broken-image box ──
+  document.addEventListener("error", function (e) {
+    var t = e.target;
+    if (!t || t.tagName !== "IMG" || !t.classList || !(t.classList.contains("mk") || t.classList.contains("logo"))) return;
+    if (!t.dataset.retried) { t.dataset.retried = "1"; var src = t.getAttribute("src").split("?")[0]; setTimeout(function () { t.src = src + "?r=" + Date.now(); }, 800); }
+    else t.style.visibility = "hidden";
+  }, true);
+
   // ── images fade in as they arrive ───────────────
   document.addEventListener("load", function (e) {
     var t = e.target;
