@@ -100,7 +100,7 @@ window.CATALOG = {
       title: "هنر صدا",
       brand: "هنر صدا · Stereo Honare Seda",
       logo: "img/brand/honareseda.png", logoW: 296, logoH: 400,
-      note: "برند مهمان رویداد Then again · سیستم‌های صوتی",
+      note: "سیستم‌های صوتی",
       layout: "grid sq",
       items: [
         { code: "H1", title: "Bang & Olufsen SC80", type: "کنسول صوتی", designer: "منسوب به ژاکوب ینسن", material: "روکش چوب Rosewood و سازه‌ی فلزی", size: "عرض ۱۲۳ · ارتفاع ۷۶ · عمق ۴۰ سانتی‌متر", year: "اواخر دهه‌ی ۱۹۷۰ تا اوایل دهه‌ی ۱۹۸۰", specs: ["دانمارک"],
