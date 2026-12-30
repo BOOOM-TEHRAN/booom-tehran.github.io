@@ -78,7 +78,7 @@
     add("وضعیت", it.condition);
     add("گواهی اصالت", yes(it.cert, "دارد", null));
     add("مشخصات", it.specs);
-    add("برند / غرفه", it.sec.brand);
+    add("برند / غرفه", it.booth != null ? it.booth : it.sec.brand);
     return r;
   }
 

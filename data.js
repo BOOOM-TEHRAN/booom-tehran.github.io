@@ -29,6 +29,7 @@
     cert       گواهی اصالت                    true = «دارد»، یا متن دلخواه
     details    نکته‌های بیشتر؛ یک متن یا فهرستی از متن‌ها:  ["…", "…"]
     desc       یک پاراگراف توضیح
+    booth      برند یا غرفه‌ی این کالا، اگر با برند بخش فرق دارد؛ "" یعنی نشان داده نشود
     imgs       عکس‌های بیشتر:  ["img/art/a14-2.jpg", "img/art/a14-3.jpg"]
     specs      (روش قدیمی) فهرست مشخصات کوتاه؛ هنوز کار می‌کند:  ["۱۸ × ۶ سانتی‌متر", "چوب راش"]
 
@@ -36,6 +37,49 @@
 */
 window.CATALOG = {
   sections: [
+    // ── مهمان‌های رویداد SET FOR WINTER ──
+    {
+      id: "mroom",
+      accent: "#b8475f", motif: "none", tagline: "آباژور",
+      nav: "ام‌روم",
+      title: "ام‌روم",
+      brand: "ام‌روم · M Room",
+      logo: "img/brand/mroom.png", logoW: 1002, logoH: 160,
+      note: "آباژورهای پرینت سه‌بعدی · مهمان رویداد SET FOR WINTER",
+      layout: "grid sq",
+      items: [
+        { code: "L1", title: "Pony", sub: "آباژور", size: "ارتفاع ۳۰ · عرض ۲۵ سانتی‌متر", material: "PLA (فیلامنت گیاهی دوستدار محیط زیست)، پرینت سه‌بعدی", details: ["همراه با لامپ LED کم‌مصرف آفتابی", "سیم کلیددار", "قابل تمیز کردن با دستمال مرطوب"], price: 11.8, img: "img/mroom/l01.jpg", w: 1000, h: 1000 },
+        { code: "L2", title: "آباژور لاله", size: "ارتفاع ۳۸ · قطر ۱۲ سانتی‌متر", material: "PLA (فیلامنت گیاهی دوستدار محیط زیست)، پرینت سه‌بعدی", details: ["همراه با لامپ LED کم‌مصرف آفتابی", "سیم کلیددار", "قابل تمیز کردن با دستمال مرطوب"], price: 7.5, img: "img/mroom/l02.jpg", w: 1000, h: 1000 },
+        { code: "L3", title: "آباژور مینی لاله", size: "ارتفاع ۳۰ · قطر ۱۲ سانتی‌متر", material: "PLA (فیلامنت گیاهی دوستدار محیط زیست)، پرینت سه‌بعدی", details: ["همراه با لامپ LED کم‌مصرف آفتابی", "سیم کلیددار", "قابل تمیز کردن با دستمال مرطوب"], price: 7.2, img: "img/mroom/l02.jpg", w: 1000, h: 1000 },
+        { code: "L4", title: "آباژور موچی", size: "ارتفاع ۲۵ · عرض ۲۵ سانتی‌متر", material: "PLA (فیلامنت گیاهی دوستدار محیط زیست)، پرینت سه‌بعدی", details: ["همراه با لامپ LED کم‌مصرف آفتابی", "سیم کلیددار", "قابل تمیز کردن با دستمال مرطوب"], price: 8.5, img: "img/mroom/l04.jpg", w: 1000, h: 1000 },
+        { code: "L5", title: "آباژور مینی موچی", size: "ارتفاع ۲۰ · عرض ۲۰ سانتی‌متر", material: "PLA (فیلامنت گیاهی دوستدار محیط زیست)، پرینت سه‌بعدی", details: ["همراه با لامپ LED کم‌مصرف آفتابی", "سیم کلیددار", "قابل تمیز کردن با دستمال مرطوب"], price: 6.8, img: "img/mroom/l05.jpg", w: 1000, h: 1000 },
+        { code: "L6", title: "آباژور سامورایی", size: "ارتفاع ۳۰ · قطر ۲۵ سانتی‌متر", material: "PLA (فیلامنت گیاهی دوستدار محیط زیست)، پرینت سه‌بعدی", details: ["همراه با لامپ LED کم‌مصرف آفتابی", "سیم کلیددار", "قابل تمیز کردن با دستمال مرطوب"], price: 7.8, img: "img/mroom/l06.jpg", w: 1000, h: 1000 },
+        { code: "L7", title: "LILIPUT", sub: "آباژور", size: "ارتفاع ۱۵ · عرض ۲۵ سانتی‌متر", material: "PLA (فیلامنت گیاهی دوستدار محیط زیست)، پرینت سه‌بعدی", details: ["همراه با لامپ LED کم‌مصرف آفتابی", "سیم کلیددار", "قابل تمیز کردن با دستمال مرطوب"], specs: ["دو کاربره: دیواری و رومیزی"], price: 6.2, img: "img/mroom/l07.jpg", w: 1000, h: 1000 },
+        { code: "L8", title: "FUJI", sub: "آباژور", price: null, img: "img/mroom/l08.jpg", w: 1000, h: 1000 }
+      ]
+    },
+    {
+      id: "juniper",
+      accent: "#1f6b45", motif: "none", tagline: "دستمال سفره‌ی لینن",
+      nav: "جونیپر",
+      title: "جونیپر",
+      brand: "جونیپر · Juniper Textile",
+      logo: "img/brand/juniper.png", logoW: 850, logoH: 160,
+      note: "دستمال سفره و آشپزخانه · مهمان رویداد SET FOR WINTER",
+      layout: "grid sq",
+      items: [
+        { code: "J1", title: "دستمال سفره", sub: "آبی، لبه‌ی سبز", size: "۴۲ × ۴۲ سانتی‌متر", material: "۱۰۰٪ لینن", specs: ["بسته‌ی ۲ تایی", "ژوردوزی"], details: ["نام رنگ: Blue – Green"], price: 0.765, img: "img/juniper/j01.jpg", w: 1000, h: 1000 },
+        { code: "J2", title: "دستمال سفره", sub: "راه‌راه آجری، لبه‌ی سبز", size: "۴۲ × ۴۲ سانتی‌متر", material: "۱۰۰٪ لینن", specs: ["بسته‌ی ۲ تایی", "ژوردوزی"], details: ["نام رنگ: Clay Stripe – Green"], price: 0.765, img: "img/juniper/j02.jpg", w: 1000, h: 1000 },
+        { code: "J3", title: "دستمال سفره", sub: "شیری، لبه‌ی قرمز", size: "۴۲ × ۴۲ سانتی‌متر", material: "۱۰۰٪ لینن", specs: ["بسته‌ی ۲ تایی", "ژوردوزی"], details: ["نام رنگ: Off White – Red"], price: 0.765, img: "img/juniper/j03.jpg", w: 1000, h: 1000 },
+        { code: "J4", title: "دستمال سفره", sub: "زیتونی، لبه‌ی صورتی", size: "۴۲ × ۴۲ سانتی‌متر", material: "۱۰۰٪ لینن", specs: ["بسته‌ی ۲ تایی", "ژوردوزی"], details: ["نام رنگ: Olive – Pink"], price: 0.765, img: "img/juniper/j04.jpg", w: 1000, h: 1000 },
+        { code: "J5", title: "دستمال سفره", sub: "چهارخانه‌ی آلویی، لبه‌ی زیتونی", size: "۴۲ × ۴۲ سانتی‌متر", material: "۱۰۰٪ لینن", specs: ["بسته‌ی ۲ تایی", "ژوردوزی"], details: ["نام رنگ: Plum Check – Olive"], price: 0.765, img: "img/juniper/j05.jpg", w: 1000, h: 1000 },
+        { code: "J6", title: "دستمال سفره", sub: "شیری، لبه‌ی سرمه‌ای", size: "۴۲ × ۴۲ سانتی‌متر", material: "۱۰۰٪ لینن", specs: ["بسته‌ی ۲ تایی", "گلدوزی"], details: ["نام رنگ: Off White – Midnight"], price: 0.89, img: "img/juniper/j06.jpg", w: 1000, h: 1000 },
+        { code: "J7", title: "دستمال سفره", sub: "راه‌راه آجری", size: "۴۲ × ۴۲ سانتی‌متر", material: "۱۰۰٪ لینن", specs: ["بسته‌ی ۲ تایی", "ساده"], details: ["نام رنگ: Clay Stripe"], price: 0.745, img: "img/juniper/j07.jpg", w: 1000, h: 1000 },
+        { code: "J8", title: "دستمال سفره", sub: "چهارخانه‌ی آلویی", size: "۴۲ × ۴۲ سانتی‌متر", material: "۱۰۰٪ لینن", specs: ["بسته‌ی ۲ تایی", "ساده"], details: ["نام رنگ: Plum Check"], price: 0.745, img: "img/juniper/j08.jpg", w: 1000, h: 1000 },
+        { code: "J9", title: "دستمال سفره", sub: "آبی مه‌آلود", size: "۴۲ × ۴۲ سانتی‌متر", material: "۱۰۰٪ لینن", specs: ["بسته‌ی ۲ تایی", "ساده"], details: ["نام رنگ: Mist Blue"], price: 0.745, img: "img/juniper/j09.jpg", w: 1000, h: 1000 },
+        { code: "J10", title: "دستمال آشپزخانه", sub: "آبی، لبه‌ی لیمویی", size: "۶۵ × ۵۰ سانتی‌متر", material: "۱۰۰٪ نخ پنبه", specs: ["تولید محدود", "ژوردوزی"], details: ["نام رنگ: Blue – Lime"], price: 0.765, img: "img/juniper/j10.jpg", w: 1000, h: 1000 }
+      ]
+    },
     {
       id: "honareseda",
       accent: "#21476A", motif: "none", tagline: "سیستم‌های صوتی وینتیج",
@@ -150,7 +194,19 @@ window.CATALOG = {
         { code: "Z1", group: "علیرضا عزیزی · DAR BE DAR", title: "علیرضا عزیزی", sub: "DBD-P03-A01", size: "۵۰ × ۵۰ سانتی‌متر", medium: "سیلک‌اسکرین", edition: "۳", price: 45, img: "img/azizi/z1.jpg", w: 1000, h: 991 },
         { code: "Z2", group: "علیرضا عزیزی · DAR BE DAR", title: "علیرضا عزیزی", sub: "DBD-P03-A02", size: "۵۰ × ۵۰ سانتی‌متر", medium: "سیلک‌اسکرین", edition: "۵", price: 75, img: "img/azizi/z2.jpg", w: 1000, h: 1000 },
         { code: "Z3", group: "علیرضا عزیزی · DAR BE DAR", title: "علیرضا عزیزی", sub: "DBD-P03-A03", size: "۵۰ × ۵۰ سانتی‌متر", medium: "سیلک‌اسکرین", edition: "۴", price: 60, img: "img/azizi/z3.jpg", w: 1000, h: 995 },
-        { code: "Z4", group: "علیرضا عزیزی · DAR BE DAR", title: "علیرضا عزیزی", sub: "DBD-P03-A04", size: "۵۰ × ۵۰ سانتی‌متر", medium: "سیلک‌اسکرین", edition: "۴", price: 80, img: "img/azizi/z4.jpg", w: 1000, h: 998 }
+        { code: "Z4", group: "علیرضا عزیزی · DAR BE DAR", title: "علیرضا عزیزی", sub: "DBD-P03-A04", size: "۵۰ × ۵۰ سانتی‌متر", medium: "سیلک‌اسکرین", edition: "۴", price: 80, img: "img/azizi/z4.jpg", w: 1000, h: 998 },
+        { code: "P1", group: "پوسترهای سینمای ایران", title: "محمدعلی حدت", name: "پوستر فیلم مهر گیاه", size: "۷۰ × ۵۰ سانتی‌متر", medium: "سیلک‌اسکرین روی کاغذ", edition: "۲۰", year: "۱۴۰۲", booth: "", price: null, img: "img/art/p06.jpg", w: 590, h: 819 },
+        { code: "P2", group: "پوسترهای سینمای ایران", title: "محمدعلی حدت", name: "پوستر فیلم کندو", size: "۷۰ × ۵۰ سانتی‌متر", medium: "سیلک‌اسکرین روی کاغذ", edition: "۲۰", year: "۱۳۹۹", booth: "", price: null, img: "img/art/p03.jpg", w: 614, h: 850 },
+        { code: "P3", group: "پوسترهای سینمای ایران", title: "محمدرضا دادگر", name: "پوستر فیلم سکه", size: "۷۰ × ۵۰ سانتی‌متر", medium: "سیلک‌اسکرین روی کاغذ", edition: "۲۰", year: "۱۴۰۲", booth: "", price: null, img: "img/art/p01.jpg", w: 654, h: 896 },
+        { code: "P4", group: "پوسترهای سینمای ایران", title: "محمدرضا دادگر", name: "پوستر فیلم باشو، غریبه‌ی کوچک", size: "۷۰ × ۵۰ سانتی‌متر", medium: "سیلک‌اسکرین روی کاغذ", edition: "۲۰", year: "۱۴۰۲", booth: "", price: null, img: "img/art/p02.jpg", w: 613, h: 860 },
+        { code: "P5", group: "پوسترهای سینمای ایران", title: "محمدرضا دادگر", name: "پوستر فیلم امیرحمزه‌ی دلدار و گور دلگیر", size: "۷۰ × ۵۰ سانتی‌متر", medium: "سیلک‌اسکرین روی کاغذ", edition: "۲۰", year: "۱۴۰۲", booth: "", price: null, img: "img/art/p04.jpg", w: 658, h: 919 },
+        { code: "P6", group: "پوسترهای سینمای ایران", title: "احمد مسعودی", name: "پوستر فیلم رضا موتوری", size: "۷۰ × ۵۰ سانتی‌متر", medium: "سیلک‌اسکرین روی کاغذ", edition: "۲۰", year: "۱۳۹۸", booth: "", price: null, img: "img/art/p05.jpg", w: 624, h: 881 },
+        { code: "P7", group: "پوسترهای سینمای ایران", title: "احمد مسعودی", name: "پوستر فیلم تنگسیر", size: "۷۰ × ۵۰ سانتی‌متر", medium: "سیلک‌اسکرین روی کاغذ", edition: "۲۰", year: "۱۳۹۸", booth: "", price: null, img: "img/art/p07.jpg", w: 658, h: 920 },
+        { code: "P8", group: "پوسترهای سینمای ایران", title: "مرتضی ممیز", name: "پوستر فیلم بن‌بست", size: "۷۰ × ۵۰ سانتی‌متر", medium: "سیلک‌اسکرین روی کاغذ", edition: "۲۰", year: "۱۳۹۴", booth: "", price: null, img: "img/art/p08.jpg", w: 658, h: 920 },
+        { code: "P9", group: "پوسترهای سینمای ایران", title: "مرتضی ممیز", name: "پوستر فیلم در غربت", size: "۷۰ × ۵۰ سانتی‌متر", medium: "سیلک‌اسکرین روی کاغذ", edition: "۲۰", year: "۱۳۹۴", booth: "", price: null, img: "img/art/p09.jpg", w: 661, h: 931 },
+        { code: "P10", group: "پوسترهای سینمای ایران", title: "ابراهیم حقیقی", name: "پوستر فیلم هامون", size: "۷۰ × ۵۰ سانتی‌متر", medium: "سیلک‌اسکرین روی کاغذ", edition: "۲۰", year: "۱۴۰۲", booth: "", price: null, img: "img/art/p10.jpg", w: 651, h: 909 },
+        { code: "P11", group: "پوسترهای سینمای ایران", title: "عزیز ساعتی", name: "پوستر فیلم چریکه‌ی تارا", size: "۷۰ × ۵۰ سانتی‌متر", medium: "سیلک‌اسکرین روی کاغذ", edition: "۲۰", year: "۱۴۰۳", booth: "", price: null, img: "img/art/p11.jpg", w: 615, h: 858 },
+        { code: "P12", group: "پوسترهای سینمای ایران", title: "عباس کیارستمی", name: "پوستر فیلم قیصر", size: "۷۰ × ۵۰ سانتی‌متر", medium: "سیلک‌اسکرین روی کاغذ", edition: "۲۰", year: "۱۴۰۲", booth: "", price: null, img: "img/art/p12.jpg", w: 908, h: 1184 }
       ]
     },
     {
