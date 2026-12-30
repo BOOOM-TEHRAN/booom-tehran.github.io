@@ -353,6 +353,12 @@
   .quick .mk { opacity: .8; }
   .quick .mk.tall { height: 34px; top: 12px; max-width: 26%; }
   .quick a:has(.mk.tall) b, .quick a:has(.mk.tall) em { padding-left: 30%; }
+  /* `dark: true` sections: white logo on the section's own dark colour */
+  .quick li > a.dk { background: var(--ac); border-style: solid; border-color: var(--ac); }
+  .quick a.dk b, .quick a.dk em, .quick a.dk span { color: #fff; }
+  .quick a.dk .mk { opacity: 1; }
+  .sec-head .logo.dk { box-sizing: content-box; height: 44px; padding: 12px 20px; border-radius: 12px; background: var(--ac); }
+  .ev-g .lg.dk img { box-sizing: content-box; height: 22px; padding: 7px 12px; border-radius: 8px; background: var(--br); }
   /* sections: more air, calmer headings */
   .sec { padding-block: 56px 16px; }
   .sec-head { margin-bottom: 28px; padding-inline-start: 14px; border-inline-start-width: 3px; }
@@ -471,7 +477,7 @@
       <ul class="ev-g" aria-label="با همراهی">
         <li><a href="#mroom"><img src="img/brand/mroom.png" alt="M Room" width="1002" height="160"></a></li>
         <li><a href="#juniper"><img src="img/brand/juniper.png" alt="Juniper Textile" width="850" height="160"></a></li>
-        <li class="lg"><img src="img/brand/jav.png" alt="Jav Ceramic" width="490" height="200"></li>
+        <li class="lg dk"><a href="#jav"><img src="img/brand/jav-white.png" alt="Jav Ceramic" width="490" height="200"></a></li>
         <li class="lg"><img src="img/brand/drop.png" alt="Space by Drop" width="414" height="200"></li>
         <li><span lang="en" dir="ltr">Ansu Atelier</span></li>
       </ul>

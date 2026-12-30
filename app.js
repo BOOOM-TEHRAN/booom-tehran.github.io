@@ -114,7 +114,7 @@
     var mark = s.logo
       ? '<img class="mk' + tall(s) + '" src="' + esc(s.logo) + '"' + dims(s) + ' alt="" aria-hidden="true">'
       : s.motif === "paint" ? '<i class="mk frame" aria-hidden="true"></i>' : "";
-    return '<li><a href="#' + s.id + '"' + acc(s) + ' class="m-' + esc(s.motif || "none") + (n ? "" : " soon-t") + '">' +
+    return '<li><a href="#' + s.id + '"' + acc(s) + ' class="m-' + esc(s.motif || "none") + (n ? "" : " soon-t") + (s.dark ? " dk" : "") + '">' +
       "<b>" + esc(s.nav) + "</b>" +
       (s.tagline ? "<em>" + rich(s.tagline) + "</em>" : "") +
       "<span>" + (n ? fa(n) + " " + esc(s.unit || "قطعه") + " " + ARROW : "به‌زودی") + "</span>" + mark + "</a></li>";
@@ -189,7 +189,7 @@
     var n = s.items.length;
     var head =
       '<div class="sec-head">' +
-        (s.logo ? '<img class="logo' + tall(s) + '" src="' + esc(s.logo) + '"' + dims(s) + ' alt="' + esc(s.brand) + '" loading="lazy">' : "") +
+        (s.logo ? '<img class="logo' + tall(s) + (s.dark ? " dk" : "") + '" src="' + esc(s.logo) + '"' + dims(s) + ' alt="' + esc(s.brand) + '" loading="lazy">' : "") +
         "<h2" + ltr(s.title) + ">" + esc(s.title) + "</h2>" +
         '<p class="brand">' + rich(s.brand) + "</p>" +
         (s.note ? '<p class="note">' + rich(s.note) + "</p>" : "") +
@@ -199,7 +199,7 @@
       "</div>";
     var body = n
       ? '<div class="items ' + (s.layout || "grid") + '">' + cards(s.items, s.unit || "قطعه") + "</div>"
-      : '<div class="soon"><strong>به‌زودی</strong><p>فهرست قیمت این بخش به‌زودی اینجا قرار می‌گیرد.</p></div>';
+      : '<div class="soon"><strong>به‌زودی</strong><p>' + rich(s.soon || "فهرست قیمت این بخش به‌زودی اینجا قرار می‌گیرد.") + "</p></div>";
     return '<section class="sec" id="' + s.id + '"' + acc(s) + ' aria-label="' + esc(s.nav) + '">' + head + body + "</section>";
   }).join(""));
 

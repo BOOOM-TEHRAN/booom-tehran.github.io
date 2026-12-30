@@ -34,6 +34,7 @@
     specs      (روش قدیمی) فهرست مشخصات کوتاه؛ هنوز کار می‌کند:  ["۱۸ × ۶ سانتی‌متر", "چوب راش"]
 
   هویت هر بخش:  accent (رنگ)، motif (paint | rug | steel | dots | wood)، tagline (یک خط معرفی کارت بالای صفحه)
+  dark: true یعنی لوگوی بخش سفید است و روی زمینه‌ی تیره‌ی رنگ همان بخش می‌نشیند؛ soon متن بخشی است که هنوز کالایی ندارد
 */
 window.CATALOG = {
   sections: [
@@ -79,6 +80,18 @@ window.CATALOG = {
         { code: "J9", title: "دستمال سفره", sub: "آبی مه‌آلود", size: "۴۲ × ۴۲ سانتی‌متر", material: "۱۰۰٪ لینن", specs: ["بسته‌ی ۲ تایی", "ساده"], details: ["نام رنگ: Mist Blue"], price: 0.745, img: "img/juniper/j09.jpg", w: 1000, h: 1000 },
         { code: "J10", title: "دستمال آشپزخانه", sub: "آبی، لبه‌ی لیمویی", size: "۶۵ × ۵۰ سانتی‌متر", material: "۱۰۰٪ نخ پنبه", specs: ["تولید محدود", "ژوردوزی"], details: ["نام رنگ: Blue – Lime"], price: 0.765, img: "img/juniper/j10.jpg", w: 1000, h: 1000 }
       ]
+    },
+    {
+      id: "jav",
+      accent: "#4f2217", dark: true, motif: "none", tagline: "سرامیک",
+      nav: "Jav",
+      title: "Jav Ceramic",
+      brand: "سرامیک",
+      logo: "img/brand/jav-white.png", logoW: 490, logoH: 200,
+      note: "مهمان رویداد SET FOR WINTER",
+      soon: "کارهای سرامیک Jav را در رویداد SET FOR WINTER ببینید؛ عکس و قیمت‌ها به‌زودی همین‌جا اضافه می‌شود.",
+      layout: "grid sq",
+      items: []
     },
     {
       id: "honareseda",
