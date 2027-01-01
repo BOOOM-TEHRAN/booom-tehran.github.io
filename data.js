@@ -66,7 +66,7 @@ window.CATALOG = {
       title: "جونیپر",
       brand: "جونیپر · Juniper Textile",
       logo: "img/brand/juniper.png", logoW: 850, logoH: 160,
-      note: "دستمال سفره و آشپزخانه · مهمان رویداد SET FOR WINTER",
+      note: "دستمال سفره، حلقه‌ی دستمال و دستمال آشپزخانه · مهمان رویداد SET FOR WINTER",
       layout: "grid sq",
       items: [
         { code: "J1", title: "دستمال سفره", sub: "آبی، لبه‌ی سبز", size: "۴۲ × ۴۲ سانتی‌متر", material: "۱۰۰٪ لینن", specs: ["بسته‌ی ۲ تایی", "ژوردوزی"], details: ["نام رنگ: Blue – Green"], price: 0.765, img: "img/juniper/j01.jpg", w: 1000, h: 1000 },
@@ -78,7 +78,8 @@ window.CATALOG = {
         { code: "J7", title: "دستمال سفره", sub: "راه‌راه آجری", size: "۴۲ × ۴۲ سانتی‌متر", material: "۱۰۰٪ لینن", specs: ["بسته‌ی ۲ تایی", "ساده"], details: ["نام رنگ: Clay Stripe"], price: 0.745, img: "img/juniper/j07.jpg", w: 1000, h: 1000 },
         { code: "J8", title: "دستمال سفره", sub: "چهارخانه‌ی آلویی", size: "۴۲ × ۴۲ سانتی‌متر", material: "۱۰۰٪ لینن", specs: ["بسته‌ی ۲ تایی", "ساده"], details: ["نام رنگ: Plum Check"], price: 0.745, img: "img/juniper/j08.jpg", w: 1000, h: 1000 },
         { code: "J9", title: "دستمال سفره", sub: "آبی مه‌آلود", size: "۴۲ × ۴۲ سانتی‌متر", material: "۱۰۰٪ لینن", specs: ["بسته‌ی ۲ تایی", "ساده"], details: ["نام رنگ: Mist Blue"], price: 0.745, img: "img/juniper/j09.jpg", w: 1000, h: 1000 },
-        { code: "J10", title: "دستمال آشپزخانه", sub: "آبی، لبه‌ی لیمویی", size: "۶۵ × ۵۰ سانتی‌متر", material: "۱۰۰٪ نخ پنبه", specs: ["تولید محدود", "ژوردوزی"], details: ["نام رنگ: Blue – Lime"], price: 0.765, img: "img/juniper/j10.jpg", w: 1000, h: 1000 }
+        { code: "J10", title: "دستمال آشپزخانه", sub: "آبی، لبه‌ی لیمویی", size: "۶۵ × ۵۰ سانتی‌متر", material: "۱۰۰٪ نخ پنبه", specs: ["تولید محدود", "ژوردوزی"], details: ["نام رنگ: Blue – Lime"], price: 0.765, img: "img/juniper/j10.jpg", w: 1000, h: 1000 },
+        { code: "J11", title: "حلقه‌ی دستمال سفره", sub: "استیل، با حک Buon Appetito", size: "قطر ۳٫۵ × ارتفاع ۳ سانتی‌متر", material: "استیل", price: 0.865, img: "img/juniper/j11.jpg", imgs: ["img/juniper/j11b.jpg", "img/juniper/j11c.jpg"], w: 800, h: 800 }
       ]
     },
     {
@@ -89,9 +90,15 @@ window.CATALOG = {
       brand: "سرامیک",
       logo: "img/brand/jav-white.png", logoW: 490, logoH: 200,
       note: "مهمان رویداد SET FOR WINTER",
-      soon: "کارهای سرامیک Jav را در رویداد SET FOR WINTER ببینید؛ عکس و قیمت‌ها به‌زودی همین‌جا اضافه می‌شود.",
       layout: "grid sq",
-      items: []
+      items: [
+        { code: "V1", title: "کاسه‌ی دست‌ساز", sub: "لکه‌های قرمز روی لبه، داخل قرمز", specs: ["کالکشن اگرین"], price: 7.5, img: "img/jav/v01.jpg", w: 1000, h: 1000 },
+        { code: "V2", title: "کاسه", sub: "لبه‌برگشته، داخل قرمز", price: 5.9, img: "img/jav/v02.jpg", w: 1000, h: 1000 },
+        { code: "V3", title: "کاسه", sub: "لکه‌های قرمز، داخل قرمز", price: 4.5, img: "img/jav/v03.jpg", w: 1000, h: 1000 },
+        { code: "V4", title: "کاسه", sub: "ساده، داخل قرمز", price: 3.8, img: "img/jav/v04.jpg", w: 1000, h: 1000 },
+        { code: "V5", title: "کاسه و جاشمعی", sub: "لبه‌پهن با لکه‌های قرمز", price: 2.4, img: "img/jav/v05.jpg", w: 1000, h: 1000 },
+        { code: "V6", title: "پکیج یلدا", sub: "همراه با یک گلدان", specs: ["فقط به‌صورت پکیج فروخته می‌شود"], price: 20, img: "img/jav/v06.jpg", w: 1080, h: 720 }
+      ]
     },
     {
       id: "honareseda",
